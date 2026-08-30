@@ -18,7 +18,3 @@ Article HTML is untrusted. Active elements, handlers, image sources, and non-HTT
 ## Searching
 
 Use `rg -n -i 'known issue' categories/` for full-text search, or query structured metadata with `jq`, for example `jq '.articles[] | select(.title | test("mediation"; "i"))' manifest.json`.
-
-## Updating
-
-An browser agent uses native Chrome DevTools MCP, paginates the fixed allowlisted API, validates every `next_page`, and streams only whitelisted JSON fields to `python3 tools/mirror_builder.py ingest`. The builder stages output, records added/updated/removed/unchanged articles, and never performs network requests or extracts cookies. Run `python3 tools/mirror_builder.py validate` afterwards.
