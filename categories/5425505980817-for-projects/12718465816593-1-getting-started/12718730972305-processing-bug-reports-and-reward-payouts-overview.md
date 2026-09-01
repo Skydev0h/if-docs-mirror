@@ -8,9 +8,9 @@ section_id: 12718465816593
 section: "1. Getting Started"
 created_at: "2023-02-03T21:04:44Z"
 updated_at: "2026-07-05T21:10:02Z"
-captured_at: "2026-07-13T16:23:26.501Z"
-content_sha256: "f6d99068d8c6ab5f399faf85e2fe4ac71c5103a2ccd647e1f5711aa2ce1b4504"
-source_sha256: "c99991650bf6f7eaf2e976d825dc3ded26dc4b6d0df87aee74f0194763b8ce0a"
+captured_at: "2026-09-01T15:20:01.767Z"
+content_sha256: "f2d2749d3795d876ac1b1f9552128eb9f8e3da703a99ff169285f1324ec6c090"
+source_sha256: "6e4e824c1406ef9316845a3a921c6b2a8a60e5e8349e83670a52a0a89fa52053"
 draft: false
 outdated: false
 ---
@@ -23,21 +23,17 @@ Welcome to the Immunefi Bug Bounty platform! This article provides a brief overv
 
 Before you try your hand at processing a bug report, we recommend that you watch the Immunefi Dashboard Basics video.
 
- 	Escalations and Self Triaging 	All bug reports will be escalated to you for review and self triaging \(except spam\). Immunefi will automatically recognize spam and not escalate it to you, unless you choose to turn off the automated filtering feature. You can see all the submissions marked as spam and decide if it is worth re-evaluating them.
+	Escalations and Self Triaging	All bug reports will be escalated to you for review and self triaging \(except spam\). Immunefi will automatically recognize spam and not escalate it to you, unless you choose to turn off the automated filtering feature. You can see all the submissions marked as spam and decide if it is worth re-evaluating them.
 
- 	Communications With the Whitehat &amp; Asking Immunefi for Help 	Projects &amp; Whitehats discuss bug reports directly using the Immunefi dashboard. Immunefi can help when mediation is requested by the Project or the Whitehat. It is expected from all parties to maintain communication on the dashboard at all times.
+	Communications With the Whitehat &amp; Asking Immunefi for Help	Projects &amp; Whitehats discuss bug reports directly using the Immunefi dashboard. Immunefi can help when mediation is requested by the Project or the Whitehat. It is expected from all parties to maintain communication on the dashboard at all times.
 
- 	Advancing Dashboard Statuses  	 Projects use Quick Action tools (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4415200028305-Quick-Actions) to advance bug statuses forward to resolution.
+	Advancing Dashboard Statuses	 Projects use Quick Action tools (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4415200028305-Quick-Actions) to advance bug statuses forward to resolution.
 
- 	Changing Dashboard Severity Levels
+	Changing Dashboard Severity Levels	 Projects can lower or raise severity levels (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4415200339601) independently by providing a valid reason to the whitehat, who has to agree or disagree with the project assessment. Note that a whitehat can request Immunefi to review in case they feel a submission is being improperly assessed by the project.
 
-Projects can lower or raise severity levels (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4415200339601) independently by providing a valid reason to the whitehat, who has to agree or disagree with the project assessment. Note that a whitehat can request Immunefi to review in case they feel a submission is being improperly assessed by the project.
+	Issuing Payments to Whitehat and Immunefi	To confirm payouts and provide transparency as well as trust, projects must provide transaction IDs directly in the dashboard upon payment.
 
- 	Issuing Payments to Whitehat and Immunefi 	To confirm payouts and provide transparency as well as trust, projects must provide transaction IDs directly in the dashboard upon payment.
-
- 	Re-opening Bug Reports
-
-Projects can request Immunefi to re-open bug reports if they have been closed incorrectly.
+	Re-opening Bug Reports	Projects can request Immunefi to re-open bug reports if they have been closed incorrectly.
 
 ## Self Triaging
 
@@ -47,13 +43,13 @@ If you would like to turn off automated filtering and personally review all new 
 
 For more information on self triaging bug reports, you can read the Self (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4415211091985-Triaging-Overview) Triaging section (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4415211091985-Triaging-Overview) of our Help Center.
 
- 	What do I do if... 	Action
+	What do I do if...	Action
 
- 	The bug report is valid. 	 Use Quick Actions (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4415200028305-Quick-Actions) to advance the status of the report.
+	The bug report is valid.	 Use Quick Actions (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4415200028305-Quick-Actions) to advance the status of the report.
 
- 	The bug report is invalid. 	Reply to the whitehat with a rationale that explains why the report is invalid. Mark the report as “Closed.”
+	The bug report is invalid.	Reply to the whitehat with a rationale that explains why the report is invalid. Mark the report as “Closed.”
 
- 	There is not enough information for me to determine whether or not the report is valid or invalid. 	Reply to the whitehat with your questions. Once the whitehat responds, you can use the information to determine whether or not the report is valid.
+	There is not enough information for me to determine whether or not the report is valid or invalid.	Reply to the whitehat with your questions. Once the whitehat responds, you can use the information to determine whether or not the report is valid.
 
 ## Advancing Report Statuses
 
@@ -93,9 +89,7 @@ You can read more about changing severity levels here (link: https://immunefisup
 
 While we hope that projects and whitehats can work together to resolve reports, we understand that sometimes a neutral third party is necessary to settle disagreements. In the event that you cannot resolve an issue together, align on impact, severity and/or reward level, or in the event a whitehat becomes threatening or is breaking a rule of the Immunefi platform, you may add an Immunefi mediator for help.
 
- 	 If Immunefi is not subscribed to the bug report…  	Click the “Request Help” button at the bottom right of your submission page and select one of the reasons provided on the list.
-
- 	 If Immunefi is subscribed to the bug report…  	Reach out to us using the “Comments” section by replying to “\[Your Project Name\] and Immunefi” and explaining why you are requesting mediation.
+Click the “Request Help” button at the bottom right of your submission page and select one of the reasons provided on the list.
 
 For more information on how to request help from Immunefi, you can read the “How &amp; When to Request Help” article here (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4419205950097-How-When-to-Request-Help-).
 

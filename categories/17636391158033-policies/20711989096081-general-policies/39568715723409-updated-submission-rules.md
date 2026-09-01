@@ -8,9 +8,9 @@ section_id: 20711989096081
 section: "General Policies"
 created_at: "2025-10-01T10:23:12Z"
 updated_at: "2026-07-12T13:54:28Z"
-captured_at: "2026-07-13T16:23:26.501Z"
-content_sha256: "6f02e1ff5b01aae7f722f2ac5ec89ed01cd55b08fceae8faabaf0bb1d7cc3daa"
-source_sha256: "b30a6cef774c91e98da34539df5c868e40153d002e403f3352c7cafd7d56cd95"
+captured_at: "2026-09-01T15:20:01.767Z"
+content_sha256: "7c708b6235a23b4437e97e7601284c5c0f016378b4bb585aa62f664533621c54"
+source_sha256: "aafbe13aec164d689cbfcd7c4dcbfd1de9a750df1da507e07125c60445e7f331"
 draft: false
 outdated: false
 ---
@@ -26,8 +26,8 @@ IMPORTANT: the measures we are introducing only affect new users or accounts wit
 Your submission limit depends on your level and when your account was created:
 
 • Junior and above: 5 reports per 48 hours.
-• Novice \(account created before 12 Jun 2026\): 1 report per 24 hours.
-• Novice \(account created on/after 12 Jun 2026\): 3 starter submissions to begin with, then 1 report every 7 days.
+• Novice \(before 12 Jun 2026\): 1 report per 24 hours.
+• Novice \(on/after 12 Jun 2026\): 3 starter submissions to begin with, then 1 report every 7 days.
 
 Confirmed and paid reports never count and free their slot instantly, so quality findings are never penalized. A report closed as a duplicate of a confirmed/paid original is also forgiven. The window is rolling \(no daily reset\) and the limit is account-wide. “Submissions paused” is a separate, temporary state — you can still save drafts, and it lifts once your open reports resolve.
 

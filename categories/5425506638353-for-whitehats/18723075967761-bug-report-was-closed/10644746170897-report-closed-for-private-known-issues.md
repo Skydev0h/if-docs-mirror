@@ -1,6 +1,6 @@
 ---
 id: 10644746170897
-title: "Report Closed for Known Issues"
+title: "Report Closed for Private Known Issues"
 source_url: "https://immunefisupport.zendesk.com/hc/en-us/articles/10644746170897"
 category_id: 5425506638353
 category: "For Whitehats"
@@ -8,14 +8,14 @@ section_id: 18723075967761
 section: "Bug Report Was Closed"
 created_at: "2022-11-15T19:15:32Z"
 updated_at: "2025-03-10T17:02:20Z"
-captured_at: "2026-07-13T16:23:26.501Z"
-content_sha256: "d6bca67a64e9d8f3e9e98e40ee225f5a1e68ce73953b069f57a37eefc5ee6462"
-source_sha256: "f01b412be3d1c762e413fa32e63bf4cd913c82a2c7418e0f5d13588aa4a5166e"
+captured_at: "2026-09-01T15:20:01.767Z"
+content_sha256: "a48284e4ac10bc5b41cf22858717be647950d99a52b45fbbf1e52b80e8a46b3b"
+source_sha256: "ccaaab84bd5686012dad5dfc9f417b7c99faf73f738e425d42f88d2d892753b9"
 draft: false
 outdated: false
 ---
 
-# Report Closed for Known Issues
+# Report Closed for Private Known Issues
 
 If the bug or issue is already known to the project prior to the submission of the report, then they can close the bug report without providing a reward to the whitehat. The project can prove prior knowledge by providing:
 
@@ -46,6 +46,8 @@ If the bug or issue is already known to the project prior to the submission of t
   - Show time stamp that this happened before the escalation of the report.
 
 -  An email with dates that clearly states the vulnerability and its impacts \(this should either be forwarded to support@immunefi.com, or a PDF of the email should be attached in the bug thread\)
+
+- Internal conversation screenshots, for example, from Slack.
 
 This evidence must be provided in the dashboard when a project closes a report because of a known issue.
 

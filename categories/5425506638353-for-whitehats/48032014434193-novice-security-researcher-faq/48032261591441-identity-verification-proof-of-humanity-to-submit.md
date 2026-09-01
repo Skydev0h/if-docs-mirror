@@ -8,7 +8,7 @@ section_id: 48032014434193
 section: "Novice Security Researcher FAQ"
 created_at: "2026-06-23T12:25:40Z"
 updated_at: "2026-07-03T09:31:50Z"
-captured_at: "2026-07-13T16:23:26.501Z"
+captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "3c2c0b579df9117fcc55ba9bd969979b93623a082b31a45c76246228728a7f8e"
 source_sha256: "9f44b4d58c4275c0c686b539bef30b59b2c42ecc503801e7537469d8109ac31c"
 draft: false

@@ -6,4 +6,4 @@ Articles related to IMU Token, Token Utility, and related programs.
 
 ## Sections
 
-- [Hacker Pledging](43039200740497-hacker-pledging/README.md) — 8 articles
+- [Hacker Pledging](43039200740497-hacker-pledging/README.md) — 9 articles

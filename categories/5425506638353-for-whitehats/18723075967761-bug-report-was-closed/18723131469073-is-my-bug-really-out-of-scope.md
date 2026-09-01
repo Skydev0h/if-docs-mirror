@@ -8,7 +8,7 @@ section_id: 18723075967761
 section: "Bug Report Was Closed"
 created_at: "2023-09-20T23:23:12Z"
 updated_at: "2023-09-20T23:23:12Z"
-captured_at: "2026-07-13T16:23:26.501Z"
+captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "8e00e57b6643f370f0382a7039dc32513ca8ddb1e3a41105f5f28a9d05f9619b"
 source_sha256: "c4a99664def13f6ae5f73516193eb705ce0f76660f2a9019eaea4c036f09cfc9"
 draft: false

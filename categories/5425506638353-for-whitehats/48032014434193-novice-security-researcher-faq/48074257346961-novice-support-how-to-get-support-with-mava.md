@@ -8,9 +8,9 @@ section_id: 48032014434193
 section: "Novice Security Researcher FAQ"
 created_at: "2026-06-24T13:13:45Z"
 updated_at: "2026-07-07T11:38:04Z"
-captured_at: "2026-07-13T16:23:26.501Z"
-content_sha256: "74916266c9c9f2acaab6021ce7c01c5b48e1d355fed62a8ecf80ddceb6f53da3"
-source_sha256: "121eec96e8b1ef9a49cf470106cfbb5fd049e77f2f91960dd44cef038c22701c"
+captured_at: "2026-09-01T15:20:01.767Z"
+content_sha256: "a7a4776ab54cf79b3637d7b2b9948f4db954146d130bfe240673ed8797028d28"
+source_sha256: "17b9f49f60783a0310f448d714a0ac051a7652c1561814456ba4e572ae7b59b3"
 draft: false
 outdated: false
 ---
@@ -25,7 +25,7 @@ Mava is our support assistant on Discord. It's the fastest way to get answers ab
 
 -  Verify your account. When you arrive, you'll only see the verification channel. Verify to unlock the rest of the server, including support. 👉〔How to do it (link: https://discord.com/channels/787092485969150012/1419996303659896904/1520777871956774982)〕
 
--  Open the Mava support channel and start chatting. Go to 👉〔\#immunefAI Support - Get help here (link: https://discord.com/channels/787092485969150012/1516771792738320445)〕and just type your question. Mava replies right away.
+-  Open the Mava support channel and start chatting. Go to 👉〔\#💬│novice-support (link: https://discord.com/channels/787092485969150012/1527047479688691905)〕and just type your question. Mava replies right away.
 
 ## What to expect from Mava
 

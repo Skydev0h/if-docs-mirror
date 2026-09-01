@@ -8,7 +8,7 @@ section_id: 48034417973905
 section: "Getting Started - Account Setup"
 created_at: "2023-08-29T22:34:39Z"
 updated_at: "2026-06-24T12:21:19Z"
-captured_at: "2026-07-13T16:23:26.501Z"
+captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "180af3bdc76ccbeabd4732a5867e7bba38a8fa4227f6f51f8dae8efbcee83ddc"
 source_sha256: "5fef32d086942b1eaf89d9c42085e4cbd4696b844aaa523cb10f3f2a0fff4091"
 draft: false

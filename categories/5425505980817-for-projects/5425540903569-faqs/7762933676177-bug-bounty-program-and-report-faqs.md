@@ -8,7 +8,7 @@ section_id: 5425540903569
 section: "FAQs"
 created_at: "2022-07-19T20:11:50Z"
 updated_at: "2026-06-16T09:51:35Z"
-captured_at: "2026-07-13T16:23:26.501Z"
+captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "dcf57e289c37fd54d83dd9faa209b530260f7ea05dd69deceb344cdc893e2333"
 source_sha256: "7bdf9e3f7b9d9873daf7df951e1504583bee387a6f0bda04fdda3d784317453d"
 draft: false

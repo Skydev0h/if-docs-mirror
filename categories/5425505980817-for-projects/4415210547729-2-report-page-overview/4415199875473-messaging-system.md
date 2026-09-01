@@ -8,7 +8,7 @@ section_id: 4415210547729
 section: "2. Report Page Overview"
 created_at: "2021-12-31T15:54:32Z"
 updated_at: "2024-03-01T20:35:53Z"
-captured_at: "2026-07-13T16:23:26.501Z"
+captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "a0059c6cb8dc5ba09d301869e412fdfa49f1d340f5d6f4243f9e4ec856fd1900"
 source_sha256: "14371beb8ef41c9a79a4619d30f98774271bca725a675ce88feb9adaf3d00043"
 draft: false

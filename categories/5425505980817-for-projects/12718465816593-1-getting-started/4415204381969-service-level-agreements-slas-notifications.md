@@ -8,7 +8,7 @@ section_id: 12718465816593
 section: "1. Getting Started"
 created_at: "2021-12-31T16:04:42Z"
 updated_at: "2026-07-06T23:34:12Z"
-captured_at: "2026-07-13T16:23:26.501Z"
+captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "978e9bec513fc2dac87f4f740fd2ad6cb6e22e1643d75f326c10d22b9433e909"
 source_sha256: "c1614aed84312a47b8cb7001c58136076f8016d114552a78102715dc9242bd60"
 draft: false

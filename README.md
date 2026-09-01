@@ -2,10 +2,10 @@
 
 Read-only Markdown mirror of the Immunefi Zendesk Knowledge Base.
 
-- Captured: `2026-07-13T16:23:26.501Z`
+- Captured: `2026-09-01T15:20:01.767Z`
 - Categories: 5
 - Sections: 30
-- Articles: 190
+- Articles: 193
 - Entry point: [full index](INDEX.md)
 - Change history: [CHANGELOG.md](CHANGELOG.md)
 
@@ -13,7 +13,7 @@ Read-only Markdown mirror of the Immunefi Zendesk Knowledge Base.
 
 Capture is restricted to `https://immunefisupport.zendesk.com/hc/en-us` and its `/api/v2/help_center/en-us/` JSON API. No cookies, headers, account/profile data, browser state, Google data, or authentication artifacts are stored. Attachments are not downloaded and external links are not traversed.
 
-Article HTML is untrusted. Active elements, handlers, image sources, and non-HTTPS links are discarded; the result is escaped inert Markdown/plain text. Paths use numeric Zendesk IDs plus strict slugs and are checked to remain under this directory. Directories are `0700`; files are `0600`.
+Article HTML is untrusted. Active elements, handlers, image sources, and non-HTTPS links are discarded; the result is escaped inert Markdown/plain text. Paths use numeric Zendesk IDs plus strict slugs and are checked to remain under this directory.
 
 ## Searching
 

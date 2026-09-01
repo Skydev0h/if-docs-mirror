@@ -1,8 +1,8 @@
 # Immunefi Help Center index
 
-Captured: `2026-07-13T16:23:26.501Z`
+Captured: `2026-09-01T15:20:01.767Z`
 
-5 categories · 30 sections · 190 articles
+5 categories · 30 sections · 193 articles
 
 ## [For Projects](categories/5425505980817-for-projects/README.md)
 
@@ -157,7 +157,7 @@ Captured: `2026-07-13T16:23:26.501Z`
 
 - [Duplicate Reports](categories/5425506638353-for-whitehats/18723075967761-bug-report-was-closed/14493487499153-duplicate-reports.md)
 - [Is my bug really out-of-scope?](categories/5425506638353-for-whitehats/18723075967761-bug-report-was-closed/18723131469073-is-my-bug-really-out-of-scope.md)
-- [Report Closed for Known Issues](categories/5425506638353-for-whitehats/18723075967761-bug-report-was-closed/10644746170897-report-closed-for-known-issues.md)
+- [Report Closed for Private Known Issues](categories/5425506638353-for-whitehats/18723075967761-bug-report-was-closed/10644746170897-report-closed-for-private-known-issues.md)
 
 ### [I've Been Paid](categories/5425506638353-for-whitehats/19119116835345-i-ve-been-paid/README.md)
 
@@ -202,6 +202,7 @@ Captured: `2026-07-13T16:23:26.501Z`
 - [Updated Submission Rules](categories/17636391158033-policies/20711989096081-general-policies/39568715723409-updated-submission-rules.md)
 - [Updated Mediation Request Rules](categories/17636391158033-policies/20711989096081-general-policies/40639330778001-updated-mediation-request-rules.md)
 - [Reported Application or Website Takedown](categories/17636391158033-policies/20711989096081-general-policies/43056642368913-reported-application-or-website-takedown.md)
+- [Pay to Submit](categories/17636391158033-policies/20711989096081-general-policies/49007205864977-pay-to-submit.md)
 - [Arbitration Overview](categories/17636391158033-policies/20711989096081-general-policies/26081514838673-arbitration-overview.md)
 - [Responsible Publication Policy](categories/17636391158033-policies/20711989096081-general-policies/20711991072913-responsible-publication-policy.md)
 - [Project Timelines to Fix Publicly Disclosed Vulnerabilities](categories/17636391158033-policies/20711989096081-general-policies/17636415287825-project-timelines-to-fix-publicly-disclosed-vulnerabilities.md)
@@ -210,6 +211,7 @@ Captured: `2026-07-13T16:23:26.501Z`
 
 - [Step-by-step POCs for Audit Competitions](categories/17636391158033-policies/25655339210385-audit-competition-attackathon-and-invite-only-policies/33260632501777-step-by-step-pocs-for-audit-competitions.md)
 - [Insight Severity Level](categories/17636391158033-policies/25655339210385-audit-competition-attackathon-and-invite-only-policies/34179768760337-insight-severity-level.md)
+- [How Audit Competitions Work: Rules and Policies](categories/17636391158033-policies/25655339210385-audit-competition-attackathon-and-invite-only-policies/48851147752081-how-audit-competitions-work-rules-and-policies.md)
 - [Evaluation Process for Audit Competitions](categories/17636391158033-policies/25655339210385-audit-competition-attackathon-and-invite-only-policies/33444288077201-evaluation-process-for-audit-competitions.md)
 - [Standardized Competition Reward Terms](categories/17636391158033-policies/25655339210385-audit-competition-attackathon-and-invite-only-policies/31657285001873-standardized-competition-reward-terms.md)
 - [KYC Process for Audit Competitions](categories/17636391158033-policies/25655339210385-audit-competition-attackathon-and-invite-only-policies/32264466580497-kyc-process-for-audit-competitions.md)
@@ -281,6 +283,7 @@ Captured: `2026-07-13T16:23:26.501Z`
 - [Hacker Pledging - Season 1 Bonus Rewards](categories/43039162461201-imu-token/43039200740497-hacker-pledging/44739484649233-hacker-pledging-season-1-bonus-rewards.md)
 - [Hacker Pledging - Season 2 Parameters](categories/43039162461201-imu-token/43039200740497-hacker-pledging/45086738103185-hacker-pledging-season-2-parameters.md)
 - [Hacker Pledging Program Terms &amp; Conditions](categories/43039162461201-imu-token/43039200740497-hacker-pledging/48227733003025-hacker-pledging-program-terms-conditions.md)
+- [Hacker Pledging - Season 3 Parameters](categories/43039162461201-imu-token/43039200740497-hacker-pledging/48822505510033-hacker-pledging-season-3-parameters.md)
 - [How Hacker Pledging Rewards Work](categories/43039162461201-imu-token/43039200740497-hacker-pledging/43039365847825-how-hacker-pledging-rewards-work.md)
 - [Hacker Pledging - Season 1 Parameters](categories/43039162461201-imu-token/43039200740497-hacker-pledging/43039344955537-hacker-pledging-season-1-parameters.md)
 - [Relentless Security Limited: Hacker Pledging Program \(Distribution\) Privacy Policy](categories/43039162461201-imu-token/43039200740497-hacker-pledging/43140100166289-relentless-security-limited-hacker-pledging-program-distribution-privacy-policy.md)
