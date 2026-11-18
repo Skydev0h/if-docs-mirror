@@ -7,9 +7,9 @@ category: "For Whitehats"
 section_id: 18488072722705
 section: "I've Spotted A Bug"
 created_at: "2023-05-18T21:17:58Z"
-updated_at: "2023-10-05T00:02:47Z"
-content_sha256: "268ca63aa67f6c845799132bc32d38b1f977875ddf36f410e41df5e4d51498be"
-source_sha256: "a8b04b1e5fb76dac044b02a78f000be82c26d2a240576839e8dfa0fd03f5223b"
+updated_at: "2026-10-02T23:24:59Z"
+content_sha256: "3b84b92985ebeb8607bd0f6233324e3a758005cbda1a652d3d7607ed605ff629"
+source_sha256: "e88ab2eab5273238f6ac94d82d3fcb1e69b3797b0ff9d3527c6916e687640f11"
 draft: false
 outdated: false
 ---
@@ -32,13 +32,13 @@ outdated: false
 
 - Is the asset you’re reporting on in scope?
 
-- If the asset is out of scope, does the bug bounty program say it adheres to Primacy of Impact (link: https://immunefisupport.zendesk.com/hc/en-us/articles/12340245635089-Best-Practices-Primacy-of-Impact)?
+- If the asset is out of scope, does the bug bounty program say it adheres to Primacy of Impact (link: https://immunefisupport.zendesk.com/hc/en-us/articles/12340245635089-Best-Practices-Primacy-of-Impact%C2%A0)?
 
 - Is the impact in scope?
 
 - Is there a PoC requirement for the severity of the impact
 
-- Did you make sure that you understand the impact (link: https://immunefisupport.zendesk.com/hc/en-us/articles/13333032674961-Severity-Classification-System) you’re selecting?
+- Did you make sure that you understand the impact (link: https://immunefisupport.zendesk.com/hc/en-us/articles/13333032674961-Severity-Classification-System%C2%A0) you’re selecting?
 
 - Is the bug listed on the bug bounty program page a known issue?
 
@@ -58,7 +58,7 @@ outdated: false
 
 - Have you provided sufficient evidence for all your claims?
 
-- Have you used our Bug Report Template (link: https://immunefisupport.zendesk.com/hc/en-us/articles/12435277406481-Bug-Report-Template)?
+- Have you used our Bug Report Template (link: https://immunefisupport.zendesk.com/hc/en-us/articles/12435277406481-Bug-Report-Template%C2%A0)?
 
 ## Proof of Concept \(PoC\)
 
@@ -74,13 +74,13 @@ outdated: false
 
 - Have you used our PoC Templates (link: https://github.com/immunefi-team/forge-poc-templates)?
 
-- Have you read and followed our PoC Guidelines and Rules (link: https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules)?
+- Have you read and followed our PoC Guidelines and Rules (link: https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561-Proof-of-Concept-PoC-Guidelines-and-Rules%C2%A0)?
 
-- Did you make sure to show the kill-chain if reporting a subdomain takeover (link: https://immunefisupport.zendesk.com/hc/en-us/articles/14352199704593-Reported-Subdomain-Takeovers)?
+- Did you make sure to show the kill-chain if reporting a subdomain takeover (link: https://immunefisupport.zendesk.com/hc/en-us/articles/14352199704593-Reported-Subdomain-Takeovers%C2%A0)?
 
 ## Post-Bug Report Submission
 
-- Have you attempted to engage in productive dialogue with the project first before calling in Immunefi for mediation and support (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4419492528913-How-When-to-Request-Help-or-Mediation)?
+- Have you attempted to engage in productive dialogue with the project first before calling in Immunefi for mediation and support (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4419492528913-How-When-to-Request-Help-or-Mediation%C2%A0)?
 
 - Before requesting help from Immunefi because of a non-responsive project, have you read the SLAs for project response times (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4415204381969-Service-Level-Agreements-SLAs-Notifications-)?
 

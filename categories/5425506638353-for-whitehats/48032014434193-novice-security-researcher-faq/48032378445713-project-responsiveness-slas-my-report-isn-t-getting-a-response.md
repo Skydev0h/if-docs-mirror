@@ -7,9 +7,9 @@ category: "For Whitehats"
 section_id: 48032014434193
 section: "Novice Security Researcher FAQ"
 created_at: "2026-06-23T12:28:03Z"
-updated_at: "2026-06-23T12:41:42Z"
-content_sha256: "f49bff2806eaf1708f6ce8e23ff2c85a1e0dc23b3cdc46f5a4f370fbbad00508"
-source_sha256: "34e1d2b925d57c8cf124574e67c4914bacdc07cbe28e5be3a0974beeb87b92ce"
+updated_at: "2026-09-02T05:39:11Z"
+content_sha256: "7cb556a4ed0591fb20e1b12d31485cbeea1ae1e6f596aed2156dc69ef96c236c"
+source_sha256: "0c2d0e4a3224a02c8cdd796a386f5803a80952f26a7db378ed6f5b73f9dc0434"
 draft: false
 outdated: false
 ---
@@ -26,7 +26,7 @@ Today there are a few different SLAs depending on how the program is set up:
 
 - Projects without managed triage: your report goes directly to the project.
 
-Once the report is with the project, they have 48 hours to review and give a first response, and then 7 or 14 days to respond to and conclude the report depending on severity: High and Critical reports get 14 days; everything below gets 7 days. See Severity Classification System (link: https://immunefisupport.zendesk.com/hc/en-us/articles/13333032674961-Severity-Classification-System) and Bug Report Statuses (link: https://immunefisupport.zendesk.com/hc/en-us/articles/11891589152529-Bug-Report-Statuses).
+Once the report is with the project, they have 7 or 14 days to respond to and conclude the report depending on severity: High and Critical reports get 14 days; everything below gets 7 days. See Severity Classification System (link: https://immunefisupport.zendesk.com/hc/en-us/articles/13333032674961-Severity-Classification-System) and Bug Report Statuses (link: https://immunefisupport.zendesk.com/hc/en-us/articles/11891589152529-Bug-Report-Statuses).
 
 ## How it works for you — expected behavior
 

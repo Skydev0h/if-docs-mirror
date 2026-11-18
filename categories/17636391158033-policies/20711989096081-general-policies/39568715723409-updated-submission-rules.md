@@ -7,9 +7,9 @@ category: "Policies"
 section_id: 20711989096081
 section: "General Policies"
 created_at: "2025-10-01T10:23:12Z"
-updated_at: "2026-07-12T13:54:28Z"
-content_sha256: "7c708b6235a23b4437e97e7601284c5c0f016378b4bb585aa62f664533621c54"
-source_sha256: "aafbe13aec164d689cbfcd7c4dcbfd1de9a750df1da507e07125c60445e7f331"
+updated_at: "2026-11-17T14:49:52Z"
+content_sha256: "435e9bb456bbf95ac6861c7a1699ee5226c7317124f24ac0b2c207460ad1b08c"
+source_sha256: "8fe84b48891be8417eaf2862757201dfa0884ff561762755170464a49720107a"
 draft: false
 outdated: false
 ---
@@ -65,6 +65,8 @@ The fee depends on how many reports you've had closed as invalid in a row:
 - 10 or more invalid reports in a row: submissions are paused for 30 days — a soft-ban reviewed once a month by our Hacker Success team.
 
 As soon as one of your reports comes back valid, your streak resets and you go back to submitting for free under your normal limit.
+
+If the report you paid this fee for is valid, you receive credits equal to the fee. See \[Credits (link: https://immunefisupport.zendesk.com/hc/en-us/articles/52584478338577)\].
 
 What counts as “valid”? A report counts as valid if it is Confirmed, Paid, or a Duplicate of a valid submission. Only reports that are actually closed as invalid add to your streak. Reports still under review don't count until they're decided — so a slow project won't push you up a tier while your reports are still open. Duplicates are treated leniently for now and don't count against you, since you can't always know in advance that a bug is a duplicate.
 

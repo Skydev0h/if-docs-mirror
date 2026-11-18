@@ -7,9 +7,9 @@ category: "Policies"
 section_id: 25655339210385
 section: "Audit Competition, Attackathon, and Invite-Only Policies"
 created_at: "2025-01-10T08:35:56Z"
-updated_at: "2026-05-27T17:08:32Z"
-content_sha256: "16a0fa5efee79cc8510cfde26bd3303416b65ebcdf1098475a0f081fa601a300"
-source_sha256: "7b318e9ccf312fb2cb7e0b709771d8668310d38c7032f07fb33a3136e9c4eac6"
+updated_at: "2026-11-10T14:57:03Z"
+content_sha256: "f52189134ba8e29a9c9b1d4abfcfc6e7722d90814c13abe8c03cd4057dc84a54"
+source_sha256: "6e7930fd42177c74027ca0ab6bad4a6353f5275fc610898823fde1a2e4c232fe"
 draft: false
 outdated: false
 ---
@@ -38,7 +38,7 @@ Information about bug severities and Insight reports can be found in Immunefi's 
 
 SR rewards are based on the severity of bugs found, in a Sybil-resistant manner.
 
-The chief finder of each bug earns 10% of that bug’s rewards. The chief finder is the first person to prove the greatest severity level of the bug.
+The chief finder of each bug earns 10% of that bug’s rewards. The chief finder is the first person who finds the bug.
 
 LowBugPoints = 0.9 \* \(0.9 ^ \(NumberOfFinders - 1\)\) / NumberOfFinders
 ChiefFinder\_LowBugBonus = 0.1 \* \(0.9 ^ \(NumberOfFinders - 1\)\)
@@ -93,7 +93,9 @@ Consider a contest with an overall reward pool of $250,000 and an All Star pool 
 
 -  Associate SRs: 1 share \(≈ $7,142.86\), with the requirement to rank in the top 50%.
 
-If no one in a particular level meets their performance requirements, that level’s shares are removed and the All Star pool rewards are proportionally distributed to any remaining levels.
+If only one All-Star is splitting the shares, the value of those shares can't exceed twice the total they earned from the competition's general pool.
+
+If no one in a particular level meets their performance requirements, that level’s shares are removed and the All Star pool rewards are proportionally distributed back to the overall pool.
 
 If no All Stars meet the requirements, the pool is folded back into the overall pool for everyone to earn from.
 

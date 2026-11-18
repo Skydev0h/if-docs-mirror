@@ -7,9 +7,9 @@ category: "For Whitehats"
 section_id: 18150894270225
 section: "Bug Report Submitted"
 created_at: "2023-09-05T22:44:05Z"
-updated_at: "2026-06-24T13:25:57Z"
-content_sha256: "7af35db53587886ac1797c8e30b178b17d01db8d16ceccb6b1245827140b4a6f"
-source_sha256: "88070a0883b261a93c9a4ef8fdd96426a9e8c9f8349c360b04931af3841e0c93"
+updated_at: "2026-11-12T21:54:21Z"
+content_sha256: "da2f2e57d22de6e02bc13f19e1402b137cdad3d3654a4430d8122d5dafc03387"
+source_sha256: "f29b78e0bb6aa1574f749d6819336418eb3fca5d8896cb90675ecd3e6f546007"
 draft: false
 outdated: false
 ---
@@ -70,11 +70,11 @@ Sincerely,
 
 \[Your Name\]”
 
-Next, request help (link: https://immunefisupport.zendesk.com/hc/en-us/articles/4419205950097-How-When-to-Request-Help-) in your bug report and include the following in your message to Immunefi:
+Next, you can request our team to verify the situation: Here you can find (link: https://immunefisupport.zendesk.com/hc/en-us/articles/18751758791313-I-need-support-who-can-I-contact) our support channels:
 
 “Hi Immunefi Team,
 
-This report has exceeded the agreed-upon SLA for a resolution. I am requesting assistance from Immunefi to resolve this, and I hope that the project team will be able to send an update without further delay.
+This report \[ID\] from program \[Program Name\] has exceeded the agreed-upon SLA for a resolution. I am requesting assistance from Immunefi to resolve this, and I hope that the project team will be able to send an update without further delay.
 
 Your assistance is much appreciated.
 
@@ -115,7 +115,6 @@ DO NOT reuse the same phrase again and again, as it will look like spam.
 DO NOT use aggressive language, make threats, or exploit the bug. If you do that, not only will you likely lose any chance of a reward, but you can get banned permanently from Immunefi.
 
 A project is taking a long time to respond to or resolve my bug report. Can I disclose it in the meantime?
-
 You can review the Responsible Publication Policy (link: https://immunefi.com/responsible-publication/) of the BBP to see if their rules allow for publication of the bug with or without consent.
 
 In most cases where the project has not yet paid or closed the bug report, DON’T disclose the bug. And if there is ongoing mediation in your bug report DON’T disclose the bug report until it has been resolved.

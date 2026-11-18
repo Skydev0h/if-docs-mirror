@@ -7,9 +7,9 @@ category: "For Projects"
 section_id: 5425540903569
 section: "FAQs"
 created_at: "2023-09-01T19:19:34Z"
-updated_at: "2023-09-26T13:47:33Z"
-content_sha256: "4e30e64dea8d306dbcb1e33db4c78d3afba98c56de1f07fe299321d46c5b70b3"
-source_sha256: "17cc98a67290d741698a76ae221c75a385ea203e8d8ae179c3826ff1347d5721"
+updated_at: "2026-09-15T12:40:20Z"
+content_sha256: "2b51738cf1647f80b80c123e266342a24232945b48d87d7f2f8af7dcfefffbde"
+source_sha256: "69a6447b2ddf8f096b23fcfd48e95baadef6a55aa751e29419086658b662ea26"
 draft: false
 outdated: false
 ---
@@ -18,7 +18,7 @@ outdated: false
 
 How do we set up our vault?
 
-To set up a vault, simply follow the instructions outlined in this help center article (link: https://immunefisupport.zendesk.com/hc/en-us/articles/18233838041745/preview/eyJhbGciOiJIUzI1NiJ9.eyJpZCI6MTgyMzM4MzgwNDE3NDUsInJldmlzaW9uX2lkIjoiMDFIQVo2R1pYQ0gwM1ZLMFdHWkdaNjJIV0ciLCJleHAiOjE2OTU0MTUyMzR9.nFzy0WW1l6uv9Q58C5UujhSu628vM92UPX-Ohn3QuTc). If, at any point, you have additional questions or require assistance, please use this form (link: https://immunefisupport.zendesk.com/hc/en-us/requests/new) to request help from our Customer Experience team.
+To set up a vault, simply follow the instructions outlined in this help center article (link: https://immunefisupport.zendesk.com/hc/en-us/articles/18233838041745-Vaults-System).
 
 How do we know that the assets stored within our vault are safe?
 

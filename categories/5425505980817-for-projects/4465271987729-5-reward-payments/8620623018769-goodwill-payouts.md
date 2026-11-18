@@ -7,9 +7,9 @@ category: "For Projects"
 section_id: 4465271987729
 section: "5. Reward Payments"
 created_at: "2022-08-24T21:34:55Z"
-updated_at: "2026-05-20T09:44:12Z"
-content_sha256: "87d52e30220c3c600009ff6a61f7f91c74933b8cc5d5caf277d04c69b9e6fb31"
-source_sha256: "987bf92062df6b69dd3c4b03cf41d35867aee88e127b35d40b9b341170108bbe"
+updated_at: "2026-09-16T01:15:03Z"
+content_sha256: "a1b2c2a368c97609a18745fb3e59040bfbb2d2a0b8454cf17fffa48990e446d3"
+source_sha256: "3826e907e70528c16bf1dd8d93b9724dd070a5fbfd0702afaa68abb0839f3c55"
 draft: false
 outdated: false
 ---
@@ -17,6 +17,8 @@ outdated: false
 # Goodwill Payouts
 
 Security researchers spend a lot of time and effort hunting bugs and writing up submissions. Therefore, it is often a good idea to offer goodwill payouts to whitehats even when a submission misses the mark. Doing so is a demonstration of good faith and it will often motivate hackers to continue hunting bugs for your program.
+
+Goodwill rewards can be issued at the discretion of the project team when these are issued for Out of Scope reports that don't lead to a fix.
 
 When should we offer goodwill payouts?
 

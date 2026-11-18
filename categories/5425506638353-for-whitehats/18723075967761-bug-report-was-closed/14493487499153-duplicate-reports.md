@@ -7,9 +7,9 @@ category: "For Whitehats"
 section_id: 18723075967761
 section: "Bug Report Was Closed"
 created_at: "2023-04-12T19:15:59Z"
-updated_at: "2026-06-24T13:45:24Z"
-content_sha256: "7742e7fdbd3d582fd105d6866c89c5a91e3017b3513c22afa797f69c7b1f4d74"
-source_sha256: "a8fbcd5a6a1a1e73ba7a31671a66a8faea39c5f73b8c0703d36dc2d4c03abdbe"
+updated_at: "2026-11-05T11:49:19Z"
+content_sha256: "8e8121e6e524912e1ca2954a9a3532ff7db66f56161ecf5ed3e0dfc12ed6c99f"
+source_sha256: "2c69de0d568c9289d850fdc8c4756837fc2665acbba7ae34eb17a164eff7f9f4"
 draft: false
 outdated: false
 ---
@@ -18,7 +18,9 @@ outdated: false
 
 A duplicate report is a report that showcases the same vulnerability as another report that has already been submitted to the project’s bug bounty program on the Immunefi platform.
 
-When a duplicate report is submitted, the project is only required to pay out the first valid report. The duplicate report is not eligible for a reward and can be closed. This is true regardless of how much time has elapsed between the initial report and the duplicate.
+The project's bounty goes to the first valid report \(earliest submission\). If you paid a submission fee on your duplicate and another researcher's original was paid \(or confirmed, in an audit competition\), you receive credits equal to the fee. See \[Credits (link: https://immunefisupport.zendesk.com/hc/en-us/articles/52584478338577)\].
+
+When a duplicate report is submitted, the project is only required to pay out the first valid report \(earliest submission\). The duplicate report is not eligible for a reward and can be closed. This is true regardless of how much time has elapsed between the initial report and the duplicate.
 
 For example: if Report 11894 and Report 12001 both detail the same re-entrancy vulnerability but Report 11894 was submitted first, then Report 12001 is a duplicate and is not eligible for reward.
 
@@ -47,3 +49,5 @@ However, if one fix would address the issue in both reports, then the second rep
 No. Duplicate reports don't count toward your accuracy — accuracy reflects valid vs invalid reports only.
 
 For your submission limit: a report closed as a duplicate of a confirmed or paid original is forgiven and doesn't use a slot; a duplicate of a still-open or rejected report does still count.
+
+Credits: if you paid a fee on a duplicate of another researcher's valid original \(paid in a bug bounty, confirmed in an audit competition\), you receive credits equal to the fee.
