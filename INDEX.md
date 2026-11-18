@@ -1,8 +1,8 @@
 # Immunefi Help Center index
 
-Captured: `2026-09-01T15:20:01.767Z`
+Captured: `2026-11-18T13:13:07.646Z`
 
-5 categories · 30 sections · 193 articles
+5 categories · 32 sections · 196 articles
 
 ## [For Projects](categories/5425505980817-for-projects/README.md)
 
@@ -73,7 +73,6 @@ Captured: `2026-09-01T15:20:01.767Z`
 - [Email Notification Thread Collapsing](categories/5425505980817-for-projects/6182693297937-feature-updates/12715960668049-email-notification-thread-collapsing.md)
 - [Public Project Performance Metrics](categories/5425505980817-for-projects/6182693297937-feature-updates/13560397572369-public-project-performance-metrics.md)
 - [Post-Report Reviews](categories/5425505980817-for-projects/6182693297937-feature-updates/14300108544401-post-report-reviews.md)
-- [Vaults System](categories/5425505980817-for-projects/6182693297937-feature-updates/18233838041745-vaults-system.md)
 - [Managed Triaging](categories/5425505980817-for-projects/6182693297937-feature-updates/20028806117009-managed-triaging.md)
 - [User Roles](categories/5425505980817-for-projects/6182693297937-feature-updates/20205029448849-user-roles.md)
 - [Dashboard View and Filter Updates](categories/5425505980817-for-projects/6182693297937-feature-updates/20300070408593-dashboard-view-and-filter-updates.md)
@@ -94,6 +93,15 @@ Captured: `2026-09-01T15:20:01.767Z`
 
 - [SR Summer 2026 🏖️ 💻](categories/5425506638353-for-whitehats/47551413554705-sr-summer/47558436152209-sr-summer-2026.md)
 - [SR Summer FAQ 🏖️ 💻](categories/5425506638353-for-whitehats/47551413554705-sr-summer/47558521860241-sr-summer-faq.md)
+
+### [Mediation](categories/5425506638353-for-whitehats/51202750023697-mediation/README.md)
+
+- [How to request a mediation \(and what we review\)](categories/5425506638353-for-whitehats/51202750023697-mediation/51210536821649-how-to-request-a-mediation-and-what-we-review.md)
+
+### [Immunefi Studio](categories/5425506638353-for-whitehats/53135048760593-immunefi-studio/README.md)
+
+- [Immunefi Studio](categories/5425506638353-for-whitehats/53135048760593-immunefi-studio/53135081936017-immunefi-studio.md)
+- [Immunefi Studio Ambassadors](categories/5425506638353-for-whitehats/53135048760593-immunefi-studio/53135987429009-immunefi-studio-ambassadors.md)
 
 ### [Getting Started - Account Setup](categories/5425506638353-for-whitehats/48034417973905-getting-started-account-setup/README.md)
 
@@ -120,6 +128,7 @@ Captured: `2026-09-01T15:20:01.767Z`
 - [Audit competitions \(support &amp; payout KYC\)](categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/48033751302417-audit-competitions-support-payout-kyc.md)
 - [Disagreeing with a report decision \(Mediation\)](categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/48034334735505-disagreeing-with-a-report-decision-mediation.md)
 - [Novice Support - How to get support with Mava](categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/48074257346961-novice-support-how-to-get-support-with-mava.md)
+- [Understanding your accuracy score](categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/50969989367569-understanding-your-accuracy-score.md)
 
 ### [I've Spotted A Bug](categories/5425506638353-for-whitehats/18488072722705-i-ve-spotted-a-bug/README.md)
 
@@ -188,7 +197,6 @@ Captured: `2026-09-01T15:20:01.767Z`
 - [Re-opened Submissions](categories/5425506638353-for-whitehats/6941491428113-feature-updates/13240975214609-re-opened-submissions.md)
 - [Public Project Performance Metrics](categories/5425506638353-for-whitehats/6941491428113-feature-updates/13560453317009-public-project-performance-metrics.md)
 - [Vaults System](categories/5425506638353-for-whitehats/6941491428113-feature-updates/18233751268241-vaults-system.md)
-- [How many mediations can I request at a time?](categories/5425506638353-for-whitehats/6941491428113-feature-updates/21144764929425-how-many-mediations-can-i-request-at-a-time.md)
 - [How to Use Immunefi AI on Your CLI](categories/5425506638353-for-whitehats/6941491428113-feature-updates/24640804884497-how-to-use-immunefi-ai-on-your-cli.md)
 - [Setting Up Your Security Researcher Profile Page](categories/5425506638353-for-whitehats/6941491428113-feature-updates/26799343570321-setting-up-your-security-researcher-profile-page.md)
 - [How the Whitehat Scoring System Works](categories/5425506638353-for-whitehats/6941491428113-feature-updates/27000006566417-how-the-whitehat-scoring-system-works.md)
@@ -203,6 +211,7 @@ Captured: `2026-09-01T15:20:01.767Z`
 - [Updated Mediation Request Rules](categories/17636391158033-policies/20711989096081-general-policies/40639330778001-updated-mediation-request-rules.md)
 - [Reported Application or Website Takedown](categories/17636391158033-policies/20711989096081-general-policies/43056642368913-reported-application-or-website-takedown.md)
 - [Pay to Submit](categories/17636391158033-policies/20711989096081-general-policies/49007205864977-pay-to-submit.md)
+- [Credits](categories/17636391158033-policies/20711989096081-general-policies/52584478338577-credits.md)
 - [Arbitration Overview](categories/17636391158033-policies/20711989096081-general-policies/26081514838673-arbitration-overview.md)
 - [Responsible Publication Policy](categories/17636391158033-policies/20711989096081-general-policies/20711991072913-responsible-publication-policy.md)
 - [Project Timelines to Fix Publicly Disclosed Vulnerabilities](categories/17636391158033-policies/20711989096081-general-policies/17636415287825-project-timelines-to-fix-publicly-disclosed-vulnerabilities.md)

@@ -7,9 +7,9 @@ category: "For Whitehats"
 section_id: 35347056089489
 section: "Immunefi All Stars"
 created_at: "2025-05-16T17:03:21Z"
-updated_at: "2026-05-28T09:20:02Z"
+updated_at: "2026-08-02T14:53:21Z"
 content_sha256: "a09bfa35d5429000cfca08bb4eebc16549a0a50fd318c3f6afb1995ca882cbf4"
-source_sha256: "a386f8567cf6fc18314b55021d05870101a6fb88653424e16195963393e2afc9"
+source_sha256: "8ea8efd88b4941bb7ef9ac09da150deb416bfb64283f45589f3340a322754d3f"
 draft: false
 outdated: false
 ---

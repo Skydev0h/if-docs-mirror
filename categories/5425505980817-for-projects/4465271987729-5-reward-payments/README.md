@@ -9,4 +9,4 @@ Process for issuing payments once you and the whitehat are aligned on validity, 
 ## Articles
 
 - [Issuing Payouts](4419189405329-issuing-payouts.md) — updated `2026-05-05T22:48:01Z`
-- [Goodwill Payouts](8620623018769-goodwill-payouts.md) — updated `2026-05-20T09:44:12Z`
+- [Goodwill Payouts](8620623018769-goodwill-payouts.md) — updated `2026-09-16T01:15:03Z`

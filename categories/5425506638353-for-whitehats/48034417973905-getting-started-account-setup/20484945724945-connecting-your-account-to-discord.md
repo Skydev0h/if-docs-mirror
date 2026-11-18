@@ -7,9 +7,9 @@ category: "For Whitehats"
 section_id: 48034417973905
 section: "Getting Started - Account Setup"
 created_at: "2023-11-27T22:33:06Z"
-updated_at: "2026-07-01T02:08:01Z"
+updated_at: "2026-10-29T13:41:59Z"
 content_sha256: "8657fb45a188d852d1210bcc5f5302f9239801d1ec8e860db739a95cc3840628"
-source_sha256: "efbb50247cd78cdb764298ddc5f2bd5336c722f8423faad57ba03eae11038412"
+source_sha256: "4f7441d3adeb2e1f64bae948bf7e9c9baf5dc87ac52fadb54363c924ff622c7a"
 draft: false
 outdated: false
 ---

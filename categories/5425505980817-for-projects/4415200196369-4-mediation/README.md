@@ -8,5 +8,5 @@ This section provides information on what to do when you and the whitehat are un
 
 ## Articles
 
-- [Mediation](16752800332177-mediation.md) — updated `2026-03-26T11:51:31Z`
-- [How &amp; When to Request Help](4419205950097-how-when-to-request-help.md) — updated `2026-05-28T16:15:38Z`
+- [Mediation](16752800332177-mediation.md) — updated `2026-11-17T13:01:32Z`
+- [How &amp; When to Request Help](4419205950097-how-when-to-request-help.md) — updated `2026-07-18T09:02:56Z`

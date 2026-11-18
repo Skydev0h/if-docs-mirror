@@ -13,5 +13,5 @@ Source: https://immunefisupport.zendesk.com/hc/en-us/categories/5425505980817
 - [Safe Harbor](26356481012113-safe-harbor/README.md) — 1 articles
 - [Time-Bound Programs](28122401328401-time-bound-programs/README.md) — 3 articles
 - [Best Practices + Policies](7670291366033-best-practices-policies/README.md) — 5 articles
-- [Feature Updates](6182693297937-feature-updates/README.md) — 10 articles
+- [Feature Updates](6182693297937-feature-updates/README.md) — 9 articles
 - [FAQs](5425540903569-faqs/README.md) — 4 articles

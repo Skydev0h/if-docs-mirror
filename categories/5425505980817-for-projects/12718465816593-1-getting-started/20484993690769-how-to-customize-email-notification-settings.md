@@ -7,9 +7,9 @@ category: "For Projects"
 section_id: 12718465816593
 section: "1. Getting Started"
 created_at: "2023-11-27T22:36:32Z"
-updated_at: "2024-03-01T20:35:26Z"
+updated_at: "2026-09-24T10:08:51Z"
 content_sha256: "73929fc68479dee9fc52e656f0a35d308e07209c68659e642770a01f1e8940f0"
-source_sha256: "77ee837becab9ca6513e99b31477e18af92fb23664690470c85fbdc0ee239ba1"
+source_sha256: "7f9e3ca843d2efd80dae7b5ce2c1c2454f3eac091e3a55a35b189340e0d92540"
 draft: false
 outdated: false
 ---

@@ -7,9 +7,9 @@ category: "For Whitehats"
 section_id: 18488072722705
 section: "I've Spotted A Bug"
 created_at: "2023-09-12T00:32:52Z"
-updated_at: "2023-10-24T21:32:59Z"
+updated_at: "2026-07-31T03:51:01Z"
 content_sha256: "291c72095cf6bea0d63d8ccc0eb5665cd81352be9cf9c55eb8f4b8b247ffe739"
-source_sha256: "b534c4ba4e388fb816bfe7a802b3190a0bc85d983187ef798e2d4c29657b0268"
+source_sha256: "4c47b900936c252e79bfecf6d7321d0638eb97315315c30449136e213ab3b293"
 draft: false
 outdated: false
 ---
