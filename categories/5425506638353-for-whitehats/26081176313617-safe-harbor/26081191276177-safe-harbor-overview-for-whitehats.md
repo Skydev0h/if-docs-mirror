@@ -8,7 +8,6 @@ section_id: 26081176313617
 section: "Safe Harbor"
 created_at: "2024-06-20T16:18:46Z"
 updated_at: "2024-11-05T11:52:26Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "d56904a13da9d416e4d8d428c8024ef9b2aec56fae3554ebbf65133e05223eaf"
 source_sha256: "168c472df4377610d228b70cb0780ea27329a48bcab0924a28ac0c8972e5cf14"
 draft: false

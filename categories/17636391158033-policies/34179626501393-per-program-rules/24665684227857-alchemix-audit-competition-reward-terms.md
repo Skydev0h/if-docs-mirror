@@ -8,7 +8,6 @@ section_id: 34179626501393
 section: "Per-Program Rules"
 created_at: "2024-04-30T10:14:56Z"
 updated_at: "2025-04-08T02:41:15Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "88ec500e86a78c9fb9eeca8e37ddce2b73e876814eb134d921e45d51ab599c96"
 source_sha256: "2a606c638ad9324b7bbf9801a311936340e62c239d0d78d420eb0aff67776fda"
 draft: false

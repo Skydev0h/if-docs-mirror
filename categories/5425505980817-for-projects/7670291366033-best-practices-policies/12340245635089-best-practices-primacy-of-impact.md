@@ -8,7 +8,6 @@ section_id: 7670291366033
 section: "Best Practices + Policies"
 created_at: "2023-01-20T20:19:19Z"
 updated_at: "2026-06-23T02:08:25Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "018542cee8d5f1fe96d1fdaa0bd43ae0d167ff4e533062f64c97ca729812a8da"
 source_sha256: "b426ef6ba682f7587d83c1feed2b1d6c44e8cdbfd9df754df5bfaec14c9028a9"
 draft: false

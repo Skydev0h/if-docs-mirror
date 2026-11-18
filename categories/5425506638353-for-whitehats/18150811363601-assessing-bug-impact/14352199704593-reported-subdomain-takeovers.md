@@ -8,7 +8,6 @@ section_id: 18150811363601
 section: "Assessing Bug Impact"
 created_at: "2023-04-06T17:47:21Z"
 updated_at: "2024-01-07T13:50:41Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "fefc6290afb14693ce1e9ced6b38ecaa4ec9e92ddc34ff1e1a2ab84f09b5365d"
 source_sha256: "60e1ddb312a4b7d7c677d056599f7a0c490979f7e30fac13df30ac612ace5f46"
 draft: false

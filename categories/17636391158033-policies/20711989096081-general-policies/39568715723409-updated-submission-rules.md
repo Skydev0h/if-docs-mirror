@@ -8,7 +8,6 @@ section_id: 20711989096081
 section: "General Policies"
 created_at: "2025-10-01T10:23:12Z"
 updated_at: "2026-07-12T13:54:28Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "7c708b6235a23b4437e97e7601284c5c0f016378b4bb585aa62f664533621c54"
 source_sha256: "aafbe13aec164d689cbfcd7c4dcbfd1de9a750df1da507e07125c60445e7f331"
 draft: false

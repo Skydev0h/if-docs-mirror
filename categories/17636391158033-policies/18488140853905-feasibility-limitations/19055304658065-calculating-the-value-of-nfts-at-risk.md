@@ -8,7 +8,6 @@ section_id: 18488140853905
 section: "Feasibility Limitations"
 created_at: "2023-10-02T19:11:52Z"
 updated_at: "2025-04-08T03:04:31Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "158d4e820150ca626b6d157e9708f3f479d6c9cb9796cd134882a1c2b12ec4c4"
 source_sha256: "4ba49c5cc6818bb645d5e17037a9b507054f866654fbdb4ab3b4824547e1f0c1"
 draft: false

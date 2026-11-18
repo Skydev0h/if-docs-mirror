@@ -8,7 +8,6 @@ section_id: 47801409727761
 section: "What is IronScore?"
 created_at: "2026-06-16T15:32:02Z"
 updated_at: "2026-06-16T15:38:39Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "abb3f2bf2b58c04dc71cc51a9ae93642e5f7f2a5d8f2fbf70ba7f29da3690172"
 source_sha256: "d2a8cfe89b78e05973415d3953b7dfdb0b334f3e3fa91bd22f09c1b83d685ed1"
 draft: false

@@ -8,7 +8,6 @@ section_id: 35347056089489
 section: "Immunefi All Stars"
 created_at: "2025-05-16T17:03:21Z"
 updated_at: "2026-05-28T09:20:02Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "a09bfa35d5429000cfca08bb4eebc16549a0a50fd318c3f6afb1995ca882cbf4"
 source_sha256: "a386f8567cf6fc18314b55021d05870101a6fb88653424e16195963393e2afc9"
 draft: false

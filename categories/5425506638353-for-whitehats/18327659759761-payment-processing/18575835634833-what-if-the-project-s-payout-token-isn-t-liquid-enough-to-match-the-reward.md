@@ -8,7 +8,6 @@ section_id: 18327659759761
 section: "Payment Processing"
 created_at: "2023-09-14T22:51:21Z"
 updated_at: "2024-02-16T05:04:55Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "b23c8af7e0440b371f84821d797f20421d11e8b069a1a4dd3e59abfd8cdab618"
 source_sha256: "4271ed157cc33df4814a2790aa4f4e3e64f4b552d6296a65c937dde6c5f94f4b"
 draft: false

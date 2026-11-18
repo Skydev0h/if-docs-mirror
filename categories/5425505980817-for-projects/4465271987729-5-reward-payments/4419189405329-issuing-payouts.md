@@ -8,7 +8,6 @@ section_id: 4465271987729
 section: "5. Reward Payments"
 created_at: "2022-01-31T18:12:06Z"
 updated_at: "2026-05-05T22:48:01Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "34647a03b41857d81cf00aa77c3f7a59eee35c3c00434c39da26bcc52835f31f"
 source_sha256: "d8081c4e00ddfcd85c9dc26783afa8b18e675937329c3fe428f22dbc52c5b557"
 draft: false

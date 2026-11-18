@@ -8,7 +8,6 @@ section_id: 4419205421969
 section: "3. Self Triaging Reports"
 created_at: "2022-12-28T23:50:04Z"
 updated_at: "2025-01-23T00:00:34Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "91f6a9c9ba82f278556441d4b668a4ea661c30b3aca1b1b3398998998bcb9af1"
 source_sha256: "a149ea341730af8cf169a45ad977747deaf349db3670fca60d3f067bb22f6676"
 draft: false

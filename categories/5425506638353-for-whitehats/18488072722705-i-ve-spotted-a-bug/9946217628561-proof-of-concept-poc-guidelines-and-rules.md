@@ -8,7 +8,6 @@ section_id: 18488072722705
 section: "I've Spotted A Bug"
 created_at: "2022-10-18T10:12:08Z"
 updated_at: "2026-07-05T08:39:06Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "f79e5ad8fdae7579c5306c741833f84d82eeea21834a383be546da919da3122a"
 source_sha256: "aa085b800970d6006636ed1a8d1b7083db5b0594e9d35b5b01100d799d000463"
 draft: false

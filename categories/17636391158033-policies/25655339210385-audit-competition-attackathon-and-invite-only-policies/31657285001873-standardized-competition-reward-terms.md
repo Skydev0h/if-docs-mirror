@@ -8,7 +8,6 @@ section_id: 25655339210385
 section: "Audit Competition, Attackathon, and Invite-Only Policies"
 created_at: "2025-01-10T08:35:56Z"
 updated_at: "2026-05-27T17:08:32Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "16a0fa5efee79cc8510cfde26bd3303416b65ebcdf1098475a0f081fa601a300"
 source_sha256: "7b318e9ccf312fb2cb7e0b709771d8668310d38c7032f07fb33a3136e9c4eac6"
 draft: false

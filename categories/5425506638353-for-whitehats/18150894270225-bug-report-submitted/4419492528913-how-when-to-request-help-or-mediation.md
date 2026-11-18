@@ -8,7 +8,6 @@ section_id: 18150894270225
 section: "Bug Report Submitted"
 created_at: "2022-02-02T14:03:58Z"
 updated_at: "2026-07-01T18:08:48Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "5d1df8c9b3c197045ea857eefcdc3aa2fd9789b57750cd61bbd5d4016f0edfd7"
 source_sha256: "b6721a291823ef146106251c93be08ad7dc6c0c45bb3bae208770cc6275dc3f7"
 draft: false

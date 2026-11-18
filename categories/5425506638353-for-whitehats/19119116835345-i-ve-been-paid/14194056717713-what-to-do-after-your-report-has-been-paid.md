@@ -8,7 +8,6 @@ section_id: 19119116835345
 section: "I've Been Paid"
 created_at: "2023-03-31T16:49:33Z"
 updated_at: "2025-01-11T00:27:29Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "9c130c63fd128173aac7766f94f21f28dbcc291e9f41ed40c916c18eb8619203"
 source_sha256: "c41651947621197f2287fe515a6e6c7d56a2fabcf0278d22ef43afe99774363f"
 draft: false

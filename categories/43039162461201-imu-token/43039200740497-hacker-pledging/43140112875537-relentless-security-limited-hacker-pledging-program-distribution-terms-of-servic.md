@@ -8,7 +8,6 @@ section_id: 43039200740497
 section: "Hacker Pledging"
 created_at: "2026-01-23T16:53:22Z"
 updated_at: "2026-01-23T16:55:39Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "31794dfb562dbf09163db36e8097e256f6b3d91f1625b370a41beea528ae0a54"
 source_sha256: "b03831c4b39f7bb985c07bdd0c76235128c90d53169b57c1748139d5c69dce78"
 draft: false

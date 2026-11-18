@@ -8,7 +8,6 @@ section_id: 28122401328401
 section: "Time-Bound Programs"
 created_at: "2024-11-17T07:28:53Z"
 updated_at: "2024-11-17T07:31:07Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "3b393017fc8d2b1fb1290101b932bfd145cb3803f5829f7f18263d158f2ea2e4"
 source_sha256: "1ff500ecfa9f960770277a4fcdeeb9834dd471514cab0bb8481ab956ee3eb6a3"
 draft: false

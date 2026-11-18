@@ -8,7 +8,6 @@ section_id: 6182693297937
 section: "Feature Updates"
 created_at: "2023-04-05T03:38:10Z"
 updated_at: "2024-03-01T20:38:38Z"
-captured_at: "2026-09-01T15:20:01.767Z"
 content_sha256: "d1a57da6acf6063fc348272cc5958531327074fba53090875a7e98fcdca9b137"
 source_sha256: "139ca863a68fd47bdd7d111ab118b5f10d51f9a66776e855033ac44fbdc8b8d5"
 draft: false
