@@ -7,9 +7,9 @@ category: "For Whitehats"
 section_id: 53135048760593
 section: "Immunefi Studio"
 created_at: "2026-11-18T08:06:26Z"
-updated_at: "2026-11-18T11:24:51Z"
-content_sha256: "a5e9016653aac8bdd949e3ba30d51103635fb273cb4bc9563479a44e8cf207a6"
-source_sha256: "c75f20fb5f0cf6f4cb48f772bdc12aa263398be75856e1c8f77da1b5c12dda9c"
+updated_at: "2026-11-18T13:30:15Z"
+content_sha256: "c08d2a6b45882b25010f38ed541b665e417853aba04f11993961f35766b71424"
+source_sha256: "dcc06caf94a203e88b9422a1439d2f0a181877790ea2e63a1e66a3cfa6992e29"
 draft: false
 outdated: false
 ---
@@ -116,7 +116,7 @@ The top 3 Ambassadors on the final leaderboard win:
 
 Terms
 
-- Prizes go to the top 3 on the final leaderboard, after we've reviewed it. We'll announce the winners \[on date\] and contact each winner directly.
+- Prizes go to the top 3 on the final leaderboard, after we've reviewed it. We'll announce the winners after the sprint ends and contact each winner directly.
 
 - The Studio time is added to your account as granted access, with no purchase needed. Its "worth in credits" is the value of the access: it isn't added to your balance.
 
@@ -152,7 +152,7 @@ Can I see who joined from my invites? Yes, you can follow the invites status fro
 
 Does it count if my friend doesn't renew after their first quarter? Yes. The reward is for activation.
 
-Where do I get help? Ask in \#studio on our Discord. For your balance or a purchase, email cs-team@immunefi.com.
+Where do I get help? Create a ticket with your case - https://immunefisupport.zendesk.com/hc/en-us/articles/18751758791313-I-need-support-who-can-I-contact (link: https://immunefisupport.zendesk.com/hc/en-us/articles/18751758791313-I-need-support-who-can-I-contact)
 
 ## The fine print
 

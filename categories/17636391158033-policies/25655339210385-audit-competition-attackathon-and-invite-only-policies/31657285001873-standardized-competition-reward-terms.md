@@ -7,9 +7,9 @@ category: "Policies"
 section_id: 25655339210385
 section: "Audit Competition, Attackathon, and Invite-Only Policies"
 created_at: "2025-01-10T08:35:56Z"
-updated_at: "2026-11-10T14:57:03Z"
-content_sha256: "f52189134ba8e29a9c9b1d4abfcfc6e7722d90814c13abe8c03cd4057dc84a54"
-source_sha256: "6e7930fd42177c74027ca0ab6bad4a6353f5275fc610898823fde1a2e4c232fe"
+updated_at: "2026-11-24T16:21:58Z"
+content_sha256: "09481ae0de8ec5f8fd3064971e3f7d41897fbfa1b55ffe93a1772db7f6c94dc7"
+source_sha256: "c3c3f7b608ee5e3116977ad071ba78c3a36f952d3689a351c9526429eb2b731b"
 draft: false
 outdated: false
 ---
@@ -71,31 +71,39 @@ Insights are NOT eligible for mediation or appeal. Begging for an Insight will r
 
 # All Star Pool
 
-The All Star pool is allocated exclusively for Immunefi All Stars and is 20% of the overall pool. All Stars can earn from the All Star pool in addition to earning from the primary reward pool.
+The All Star pool is allocated exclusively for Immunefi All Stars and is up to 20% of the overall pool. All Stars can earn from the All Star pool in addition to earning from the primary reward pool.
 
 The All Star Pool is only applicable to audit competitions and attackathons, not invite-only programs.
 
-Any All Star security researcher taking part in the competition qualifies for performance-based fixed pay if they finish in the top 10%, 33%, or 50% of the competition leaderboard, with the fixed pay amount varying in tiers corresponding to their All Star rank.
+Eligibility
 
-The pool is initially divided into 7 shares \(expressed below as percentages\).
+An All Star security researcher taking part in the competition is eligible for the All Star pool if they:
 
--  Elite SRs \(4 shares\): 57.1% of ASPpool \(ASP \* 4 /7\), with the requirement to rank in the top 10%.
+- finish in the top 33% of the competition leaderboard, and
 
--  Senior SRs \(2 shares\): 28.5% of ASPpool \(ASP \* 2 /7\), with the requirement to rank in the top 33%.
+- have at least one confirmed chief finding.
 
--  Associate SRs \(1 share\): 14.2% of ASPpool \(ASP \* 1 /7\), with the requirement to rank in the top 50%.
+All Star Bonus
 
-Consider a contest with an overall reward pool of $250,000 and an All Star pool of $50,000 pool. The pool is initially divided into 7 shares \(each worth approximately $7,142.86\), allocated as follows:
+Each eligible All Star earns a bonus equal to twice what they earned from bugs in the competition's general pool, regardless of their All Star level. Insight rewards do not count toward the bonus.
 
--  Elite SRs: 4 shares \(≈ $28,571.43\), with the requirement to rank in the top 10%.
+Bug earnings for the bonus are calculated with the full All Star pool set aside.
 
--  Senior SRs: 2 shares \(≈ $14,285.71\), with the requirement to rank in the top 33%.
+If the bonuses of all eligible All Stars add up to more than the All Star pool, each bonus is reduced in the same proportion.
 
--  Associate SRs: 1 share \(≈ $7,142.86\), with the requirement to rank in the top 50%.
+Any part of the All Star pool not paid as bonus returns to the overall pool and is distributed to all security researchers based on their points.
 
-If only one All-Star is splitting the shares, the value of those shares can't exceed twice the total they earned from the competition's general pool.
+This keeps the extra reward in balance with the researcher's performance in the contest: the more value an All Star finds, the more they can earn from the All Star pool.
 
-If no one in a particular level meets their performance requirements, that level’s shares are removed and the All Star pool rewards are proportionally distributed back to the overall pool.
+Consider a contest with an overall reward pool of $250,000 and an All Star pool of up to $50,000, with two eligible All Stars:
+
+- All Star A earned $10,000 from bugs: bonus of $20,000.
+
+- All Star B earned $4,000 from bugs: bonus of $8,000.
+
+Total bonuses: $28,000. This is below the $50,000 limit, so both bonuses are paid in full and the remaining $22,000 returns to the overall pool.
+
+If All Star A had earned $20,000 and All Star B $10,000, their bonuses \($40,000 and $20,000\) would add up to $60,000, above the $50,000 limit. Each bonus would then be reduced in the same proportion: All Star A would receive $33,333.33 and All Star B $16,666.67.
 
 If no All Stars meet the requirements, the pool is folded back into the overall pool for everyone to earn from.
 
@@ -131,7 +139,7 @@ Payouts:
 
 C: \(1.2 / 3.4\) × $25,000 = $8,823.53
 
-All Star Pool is always 20% of the maximum unlocked reward pool and Podium Pool is always 10%. The AC page will always contain the numbers calculated form the highest possible reward pool.
+All Star Pool is up to 20% of the maximum unlocked reward pool and Podium Pool is always 10%. The AC page will always contain the numbers calculated from the highest possible reward pool.
 
 # Payment Terms
 
