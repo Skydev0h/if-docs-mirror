@@ -7,9 +7,9 @@ category: "For Whitehats"
 section_id: 48032014434193
 section: "Novice Security Researcher FAQ"
 created_at: "2026-06-24T13:13:45Z"
-updated_at: "2026-11-12T17:35:22Z"
+updated_at: "2026-11-24T10:40:48Z"
 content_sha256: "a7a4776ab54cf79b3637d7b2b9948f4db954146d130bfe240673ed8797028d28"
-source_sha256: "a779652f408ba4dab2075d4399570406f7c762f685d477cef46bfe4b6736a186"
+source_sha256: "5fc185b8719a2aadcfacffc327fef6837b21e92b6a077750ba9b24defe9a2d35"
 draft: false
 outdated: false
 ---
