@@ -7,9 +7,9 @@ category: "For Projects"
 section_id: 6182693297937
 section: "Feature Updates"
 created_at: "2023-11-09T21:49:15Z"
-updated_at: "2023-11-14T14:15:49Z"
-content_sha256: "4424532e5b84215f047288c69a2b27a290934a6e88d21b6f97ff363720640407"
-source_sha256: "2b6aca6ae0d51b6e0e7ee6f31517e1126e5cfc04475766805b2eee2ce8228f76"
+updated_at: "2026-12-16T09:12:10Z"
+content_sha256: "e22d6e7ad33a708b2c71bee916f51afb3c4e693dbfc0bce1bacf1f9ff4cf1324"
+source_sha256: "1adf2c910ac8fc84c5b3c71a6ec100db27514ae2d0365c7b652d0e91c63c0e57"
 draft: false
 outdated: false
 ---
@@ -26,41 +26,7 @@ This means that you can spend less time reviewing invalid reports and more time 
 
 ## How does it work?
 
-There are three subscription options for the premium triaging feature.
-
- 	Subscription Option 	Time Saver 	Signal Booster 	Expert Assessment
-
- 	Features
-
-- 24/7 coverage
-
-- 12 hr SLA for “Critical” and “High” Blockchain/DLT/Smart Contract Reports \(24 Hours all other severities\)
-
-- 24 hr SLA for Web/App for “Critical” and “High” \(48 hrs for all other severities\)
-
-- Suppress Out of Scope , Spam and Invalid
-
-- Triagers check for correctness in Severity reported
-
-- Quarterly report on program metrics
-
-- All the benefits of Time Saver, plus
-
-- Quality Control:
-
-  - Triagers work with WH to ensure the completeness and correctness of the report
-
-  - Once the report is complete and accurate, it is escalated to the project
-
--  Note: If Immunefi receives a report that has perceived catastrophic consequences we will always escalate that to your team immediately
-
-- All the benefits of Signal Booster, plus
-
-- Preliminary technical assessment on the report prepared and delivered to you
-
--  Note: If Immunefi receives a report that has perceived catastrophic consequences we will always escalate that to your team immediately
-
-Regardless of which subscription option you choose, signing up for our premium triaging service means that one of our expert triagers will be subscribed whenever a whitehat submits a report to your program. If, after analyzing the report, our triager believes that it is valid, they will escalate it. If they believe that the report is not valid, out of scope, or spam, they will close it. The report will always be escalated to you within 12 hours for Blockchain, DLT, and Smart Contract submissions, or 24 hours for Web/App submissions.
+When you signing up for our premium triaging service means that one of our expert triagers will be subscribed whenever a whitehat submits a report to your program. If, after analyzing the report, our triager believes that it is valid, they will escalate it. If they believe that the report is not valid, out of scope, or spam, they will close it.
 
 We will also check to ensure that the reported severity is correct, and we will provide you with a quarterly report on your program’s metrics.
 

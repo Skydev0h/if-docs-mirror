@@ -1,15 +1,15 @@
 ---
-id: 50969989367569
+id: 16812282870545
 title: "Understanding your accuracy score"
-source_url: "https://immunefisupport.zendesk.com/hc/en-us/articles/50969989367569"
+source_url: "https://immunefisupport.zendesk.com/hc/en-us/articles/16812282870545"
 category_id: 5425506638353
 category: "For Whitehats"
 section_id: 48032014434193
 section: "Novice Security Researcher FAQ"
-created_at: "2026-09-17T06:18:13Z"
-updated_at: "2026-09-17T06:24:27Z"
+created_at: "2023-07-07T17:32:28Z"
+updated_at: "2026-12-14T11:20:26Z"
 content_sha256: "80a39d2b30db95b08c12edecfe822038cdac3127e2b21cf512085f13f05cd81c"
-source_sha256: "4da16a8a072bb76f292f6bdfd6b823585ce65bf637cd2627bf270b327d81851f"
+source_sha256: "bcbdadeb6dd0c0696e57d546d05c33eb68e05a4746fece0e3f0426d8a7207a29"
 draft: false
 outdated: false
 ---
