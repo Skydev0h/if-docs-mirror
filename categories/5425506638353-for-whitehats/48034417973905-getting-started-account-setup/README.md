@@ -6,9 +6,9 @@ Source: https://immunefisupport.zendesk.com/hc/en-us/sections/48034417973905
 
 ## Articles
 
-- [I need support, who can I contact?](18751758791313-i-need-support-who-can-i-contact.md) — updated `2026-11-20T23:51:55Z`
-- [Proof of Humanity Verification](46251189221521-proof-of-humanity-verification.md) — updated `2026-11-16T05:38:56Z`
-- [Connecting Your Account to Discord](20484945724945-connecting-your-account-to-discord.md) — updated `2026-10-29T13:41:59Z`
+- [I need support, who can I contact?](18751758791313-i-need-support-who-can-i-contact.md) — updated `2026-12-14T14:22:48Z`
+- [Proof of Humanity Verification](46251189221521-proof-of-humanity-verification.md) — updated `2026-12-14T15:12:38Z`
+- [Connecting Your Account to Discord](20484945724945-connecting-your-account-to-discord.md) — updated `2026-12-02T02:42:56Z`
 - [I was hunting on a project and their bug bounty program disappeared. Why?](18937701046545-i-was-hunting-on-a-project-and-their-bug-bounty-program-disappeared-why.md) — updated `2026-07-28T16:57:04Z`
 - [I've been banned. What can I do?](18576017127825-i-ve-been-banned-what-can-i-do.md) — updated `2026-08-22T09:17:00Z`
 - [Rules That Projects On Immunefi Must Follow](18150923752721-rules-that-projects-on-immunefi-must-follow.md) — updated `2026-06-24T12:21:19Z`

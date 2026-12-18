@@ -7,9 +7,9 @@ category: "Policies"
 section_id: 18488140853905
 section: "Feasibility Limitations"
 created_at: "2024-08-08T19:00:29Z"
-updated_at: "2025-04-08T03:04:31Z"
+updated_at: "2026-12-14T23:34:47Z"
 content_sha256: "4fa1190dc5db9654b1d0e452ce4bcbdc00e7fdc265911d6c4837def6a87a8d04"
-source_sha256: "0aed0d87d6b6c67759f88285e4a387a5ebdacc4b44d4686b33308ed868bf243b"
+source_sha256: "25f16abb7636bd4a16c1f13352481240aad27fa720d52d109b0d75a51a6028f8"
 draft: false
 outdated: false
 ---

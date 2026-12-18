@@ -7,9 +7,9 @@ category: "For Whitehats"
 section_id: 18723075967761
 section: "Bug Report Was Closed"
 created_at: "2023-04-12T19:15:59Z"
-updated_at: "2026-11-05T11:49:19Z"
+updated_at: "2026-11-29T00:42:28Z"
 content_sha256: "8e8121e6e524912e1ca2954a9a3532ff7db66f56161ecf5ed3e0dfc12ed6c99f"
-source_sha256: "2c69de0d568c9289d850fdc8c4756837fc2665acbba7ae34eb17a164eff7f9f4"
+source_sha256: "5a125ce44658955bfbd28a7e369fe7f20f0814270a2843a1c8b903424b637813"
 draft: false
 outdated: false
 ---

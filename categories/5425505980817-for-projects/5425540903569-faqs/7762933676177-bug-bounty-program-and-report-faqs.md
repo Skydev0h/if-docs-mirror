@@ -7,9 +7,9 @@ category: "For Projects"
 section_id: 5425540903569
 section: "FAQs"
 created_at: "2022-07-19T20:11:50Z"
-updated_at: "2026-08-14T17:26:26Z"
+updated_at: "2026-12-07T16:39:55Z"
 content_sha256: "dcf57e289c37fd54d83dd9faa209b530260f7ea05dd69deceb344cdc893e2333"
-source_sha256: "258c5f126a459f0e9dfaf0d7dad14a6e3374da1651b43cba9d92c0962c85dbfa"
+source_sha256: "d6764f91e6bb93e8f992edbf27f2eb3d04e4bbb6d0807b65e327b2374ab44cdc"
 draft: false
 outdated: false
 ---

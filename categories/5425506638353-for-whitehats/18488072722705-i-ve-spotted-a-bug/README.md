@@ -17,4 +17,4 @@ Source: https://immunefisupport.zendesk.com/hc/en-us/sections/18488072722705
 - [What if I find a bug on a project that doesn't have an Immunefi bug bounty?](18753641369617-what-if-i-find-a-bug-on-a-project-that-doesn-t-have-an-immunefi-bug-bounty.md) — updated `2026-09-16T07:59:45Z`
 - [Bug Report Submission Form](4812946166801-bug-report-submission-form.md) — updated `2026-08-10T10:19:54Z`
 - [Bug Report Template](12435277406481-bug-report-template.md) — updated `2026-09-04T15:29:47Z`
-- [Proof of Concept \(PoC\) Guidelines and Rules](9946217628561-proof-of-concept-poc-guidelines-and-rules.md) — updated `2026-11-04T05:18:04Z`
+- [Proof of Concept \(PoC\) Guidelines and Rules](9946217628561-proof-of-concept-poc-guidelines-and-rules.md) — updated `2026-12-11T07:55:32Z`

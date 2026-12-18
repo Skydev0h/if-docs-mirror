@@ -1,9 +1,9 @@
 {
-  "captured_at": "2026-11-28T12:05:17.837Z",
+  "captured_at": "2026-12-18T12:34:40.752Z",
   "counts": {
-    "articles": 196,
+    "articles": 170,
     "categories": 5,
-    "sections": 32
+    "sections": 31
   },
-  "manifest_content_sha256": "84023c5530092cb0cbe8469c5e403901a5081d93ca9cfeefa251c3c4fc623feb"
+  "manifest_content_sha256": "d2abe9a64fc21124da6e6bdcb0763d6a835f65e31d3c872ec72a2f0a2b816ff5"
 }

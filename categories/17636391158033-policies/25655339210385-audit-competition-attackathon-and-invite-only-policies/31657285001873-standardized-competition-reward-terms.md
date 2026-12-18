@@ -7,9 +7,9 @@ category: "Policies"
 section_id: 25655339210385
 section: "Audit Competition, Attackathon, and Invite-Only Policies"
 created_at: "2025-01-10T08:35:56Z"
-updated_at: "2026-11-24T16:21:58Z"
+updated_at: "2026-12-08T21:57:28Z"
 content_sha256: "09481ae0de8ec5f8fd3064971e3f7d41897fbfa1b55ffe93a1772db7f6c94dc7"
-source_sha256: "c3c3f7b608ee5e3116977ad071ba78c3a36f952d3689a351c9526429eb2b731b"
+source_sha256: "837419badad2c61e599300cbfcff55542b34ac459e88e0bea81d23b175e76365"
 draft: false
 outdated: false
 ---

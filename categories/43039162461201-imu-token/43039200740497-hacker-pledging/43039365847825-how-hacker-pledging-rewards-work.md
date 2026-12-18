@@ -7,9 +7,9 @@ category: "IMU Token"
 section_id: 43039200740497
 section: "Hacker Pledging"
 created_at: "2026-01-20T22:07:00Z"
-updated_at: "2026-03-13T13:28:25Z"
+updated_at: "2026-11-29T19:50:45Z"
 content_sha256: "fdb79a850c31ba57e5e9e4985873581e84b3738664b91e882f9c36e34098025d"
-source_sha256: "61673e7305c4fec331dd3f690a7aa8c5fef2b1b304e61bfba9531036c7965519"
+source_sha256: "82f64fb9bc9d620f7fa1563ecec981c39d1c9931365cf1f9e56c1afa155111af"
 draft: false
 outdated: false
 ---

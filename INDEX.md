@@ -1,50 +1,31 @@
 # Immunefi Help Center index
 
-Captured: `2026-11-28T12:05:17.837Z`
+Captured: `2026-12-18T12:34:40.752Z`
 
-5 categories · 32 sections · 196 articles
+5 categories · 31 sections · 170 articles
 
 ## [For Projects](categories/5425505980817-for-projects/README.md)
 
 ### [1. Getting Started](categories/5425505980817-for-projects/12718465816593-1-getting-started/README.md)
 
-- [Processing Bug Reports and Reward Payouts Overview](categories/5425505980817-for-projects/12718465816593-1-getting-started/12718730972305-processing-bug-reports-and-reward-payouts-overview.md)
-- [Setting up 2FA with Yubico Authenticator](categories/5425505980817-for-projects/12718465816593-1-getting-started/39566008925329-setting-up-2fa-with-yubico-authenticator.md)
 - [Service Level Agreements \(SLAs\) &amp; Notifications](categories/5425505980817-for-projects/12718465816593-1-getting-started/4415204381969-service-level-agreements-slas-notifications.md)
-- [PagerDuty Notification System Setup](categories/5425505980817-for-projects/12718465816593-1-getting-started/7268746277393-pagerduty-notification-system-setup.md)
-- [How to Customize Email Notification Settings](categories/5425505980817-for-projects/12718465816593-1-getting-started/20484993690769-how-to-customize-email-notification-settings.md)
 - [Adding or Removing Users to Your Shared Telegram Group with Immunefi](categories/5425505980817-for-projects/12718465816593-1-getting-started/12878920699537-adding-or-removing-users-to-your-shared-telegram-group-with-immunefi.md)
 - [Enabling Two-Factor Authentication and Trusted Devices](categories/5425505980817-for-projects/12718465816593-1-getting-started/6856522186641-enabling-two-factor-authentication-and-trusted-devices.md)
-- [Automated Filtering](categories/5425505980817-for-projects/12718465816593-1-getting-started/9309645440273-automated-filtering.md)
 
 ### [2. Report Page Overview](categories/5425505980817-for-projects/4415210547729-2-report-page-overview/README.md)
 
 - [Severity Classification System](categories/5425505980817-for-projects/4415210547729-2-report-page-overview/13332717597585-severity-classification-system.md)
-- [Bug Report Statuses](categories/5425505980817-for-projects/4415210547729-2-report-page-overview/4415210994321-bug-report-statuses.md)
-- [Messaging System](categories/5425505980817-for-projects/4415210547729-2-report-page-overview/4415199875473-messaging-system.md)
-- [Whitehat Level and Analytics](categories/5425505980817-for-projects/4415210547729-2-report-page-overview/16812282870545-whitehat-level-and-analytics.md)
 
 ### [3. Self Triaging Reports](categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/README.md)
 
-- [Self Triaging Overview](categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/4415211091985-self-triaging-overview.md)
 - [Smart Contract Self Triaging](categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/4415211213969-smart-contract-self-triaging.md)
-- [Web/App Self Triaging](categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/4415200239505-web-app-self-triaging.md)
 - [Summary of Resolving Reports and Closing Invalid Submissions](categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/4419189092369-summary-of-resolving-reports-and-closing-invalid-submissions.md)
-- [Self-reporting Bugs and Closing Reports with Known Issues](categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/11762775894673-self-reporting-bugs-and-closing-reports-with-known-issues.md)
-- [Lowering Severity](categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/4415200339601-lowering-severity.md)
 - [Quick Actions](categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/4415200028305-quick-actions.md)
 - [Flagging Spam Reports](categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/19872757021073-flagging-spam-reports.md)
-- [Re-opening Closed Submissions](categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/13240918033425-re-opening-closed-submissions.md)
-
-### [4. Mediation](categories/5425505980817-for-projects/4415200196369-4-mediation/README.md)
-
-- [Mediation](categories/5425505980817-for-projects/4415200196369-4-mediation/16752800332177-mediation.md)
-- [How &amp; When to Request Help](categories/5425505980817-for-projects/4415200196369-4-mediation/4419205950097-how-when-to-request-help.md)
 
 ### [5. Reward Payments](categories/5425505980817-for-projects/4465271987729-5-reward-payments/README.md)
 
 - [Issuing Payouts](categories/5425505980817-for-projects/4465271987729-5-reward-payments/4419189405329-issuing-payouts.md)
-- [Goodwill Payouts](categories/5425505980817-for-projects/4465271987729-5-reward-payments/8620623018769-goodwill-payouts.md)
 
 ### [Audits](categories/5425505980817-for-projects/35546704819089-audits/README.md)
 
@@ -70,21 +51,11 @@ Captured: `2026-11-28T12:05:17.837Z`
 
 ### [Feature Updates](categories/5425505980817-for-projects/6182693297937-feature-updates/README.md)
 
-- [Email Notification Thread Collapsing](categories/5425505980817-for-projects/6182693297937-feature-updates/12715960668049-email-notification-thread-collapsing.md)
 - [Public Project Performance Metrics](categories/5425505980817-for-projects/6182693297937-feature-updates/13560397572369-public-project-performance-metrics.md)
-- [Post-Report Reviews](categories/5425505980817-for-projects/6182693297937-feature-updates/14300108544401-post-report-reviews.md)
 - [Managed Triaging](categories/5425505980817-for-projects/6182693297937-feature-updates/20028806117009-managed-triaging.md)
-- [User Roles](categories/5425505980817-for-projects/6182693297937-feature-updates/20205029448849-user-roles.md)
-- [Dashboard View and Filter Updates](categories/5425505980817-for-projects/6182693297937-feature-updates/20300070408593-dashboard-view-and-filter-updates.md)
-- [Sign-On with Google](categories/5425505980817-for-projects/6182693297937-feature-updates/24086398852625-sign-on-with-google.md)
-- [Organizations](categories/5425505980817-for-projects/6182693297937-feature-updates/24925027476625-organizations.md)
-- [Asset Management with Radar](categories/5425505980817-for-projects/6182693297937-feature-updates/34901762694161-asset-management-with-radar.md)
 
 ### [FAQs](categories/5425505980817-for-projects/5425540903569-faqs/README.md)
 
-- [Onboarding FAQs](categories/5425505980817-for-projects/5425540903569-faqs/7762766629649-onboarding-faqs.md)
-- [Vaults System FAQ](categories/5425505980817-for-projects/5425540903569-faqs/18233853887761-vaults-system-faq.md)
-- [Working with Whitehats and Immunefi FAQs](categories/5425505980817-for-projects/5425540903569-faqs/7762956000913-working-with-whitehats-and-immunefi-faqs.md)
 - [Bug Bounty Program and Report FAQs](categories/5425505980817-for-projects/5425540903569-faqs/7762933676177-bug-bounty-program-and-report-faqs.md)
 
 ## [For Whitehats](categories/5425506638353-for-whitehats/README.md)
@@ -128,7 +99,7 @@ Captured: `2026-11-28T12:05:17.837Z`
 - [Audit competitions \(support &amp; payout KYC\)](categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/48033751302417-audit-competitions-support-payout-kyc.md)
 - [Disagreeing with a report decision \(Mediation\)](categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/48034334735505-disagreeing-with-a-report-decision-mediation.md)
 - [Novice Support - How to get support with Mava](categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/48074257346961-novice-support-how-to-get-support-with-mava.md)
-- [Understanding your accuracy score](categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/50969989367569-understanding-your-accuracy-score.md)
+- [Understanding your accuracy score](categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/16812282870545-understanding-your-accuracy-score.md)
 
 ### [I've Spotted A Bug](categories/5425506638353-for-whitehats/18488072722705-i-ve-spotted-a-bug/README.md)
 

@@ -2,10 +2,10 @@
 
 Read-only Markdown mirror of the Immunefi Zendesk Knowledge Base.
 
-- Captured: `2026-11-28T12:05:17.837Z`
+- Captured: `2026-12-18T12:34:40.752Z`
 - Categories: 5
-- Sections: 32
-- Articles: 196
+- Sections: 31
+- Articles: 170
 - Entry point: [full index](INDEX.md)
 - Change history: [CHANGELOG.md](CHANGELOG.md)
 

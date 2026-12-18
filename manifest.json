@@ -1,22 +1,6 @@
 {
   "articles": [
     {
-      "body_sha256": "cf656842eb56707ff6c7dcba8bfc1059856bc7de39cd58d665688f813522e037",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "a0059c6cb8dc5ba09d301869e412fdfa49f1d340f5d6f4243f9e4ec856fd1900",
-      "created_at": "2021-12-31T15:54:32Z",
-      "id": 4415199875473,
-      "local_path": "categories/5425505980817-for-projects/4415210547729-2-report-page-overview/4415199875473-messaging-system.md",
-      "metadata_sha256": "14371beb8ef41c9a79a4619d30f98774271bca725a675ce88feb9adaf3d00043",
-      "section": "2. Report Page Overview",
-      "section_id": 4415210547729,
-      "source_sha256": "14371beb8ef41c9a79a4619d30f98774271bca725a675ce88feb9adaf3d00043",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/4415199875473",
-      "title": "Messaging System",
-      "updated_at": "2024-03-01T20:35:53Z"
-    },
-    {
       "body_sha256": "9a564a83ea6de162609e0df47ab33824e6bd4abd11d33392a0e794fd19840d76",
       "category": "For Projects",
       "category_id": 5425505980817,
@@ -24,45 +8,13 @@
       "created_at": "2021-12-31T16:08:58Z",
       "id": 4415200028305,
       "local_path": "categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/4415200028305-quick-actions.md",
-      "metadata_sha256": "d05b5c2d91ef177e07b482b4178119f0c6645af114328156c04f0d55bc15be86",
+      "metadata_sha256": "d026e0b0269dfb1ac455abc779c18874e390b8a4dc181f3abe21ad96b035ff94",
       "section": "3. Self Triaging Reports",
       "section_id": 4419205421969,
-      "source_sha256": "d05b5c2d91ef177e07b482b4178119f0c6645af114328156c04f0d55bc15be86",
+      "source_sha256": "d026e0b0269dfb1ac455abc779c18874e390b8a4dc181f3abe21ad96b035ff94",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/4415200028305",
       "title": "Quick Actions",
-      "updated_at": "2026-06-15T03:26:11Z"
-    },
-    {
-      "body_sha256": "3654b8894738793ce32c7dd84a46c8600fef7dcda27dd85574d01fbeea523613",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "844439aa5312dadbdf6888baef3c80921513d1e2edae2e2f6543251fa9a5ba49",
-      "created_at": "2021-12-31T16:29:52Z",
-      "id": 4415200239505,
-      "local_path": "categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/4415200239505-web-app-self-triaging.md",
-      "metadata_sha256": "ed9cf655a40989ee384db8fd1bd198d8f4f88f8625d2590fd8c22a646f139352",
-      "section": "3. Self Triaging Reports",
-      "section_id": 4419205421969,
-      "source_sha256": "ed9cf655a40989ee384db8fd1bd198d8f4f88f8625d2590fd8c22a646f139352",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/4415200239505",
-      "title": "Web/App Self Triaging",
-      "updated_at": "2024-03-01T20:36:48Z"
-    },
-    {
-      "body_sha256": "27eead775fd81b0fd828dd84987897030b3acf0e9ec36d2657a7770a0d15356b",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "65abfe3a1bf1807a76d291f018858fc39713ef574605221d5e5833e60d856d41",
-      "created_at": "2021-12-31T16:39:01Z",
-      "id": 4415200339601,
-      "local_path": "categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/4415200339601-lowering-severity.md",
-      "metadata_sha256": "2b75c0f224badabd3b11979c4ba1fd5d93093ef3424bce7cf6cb4f524421bee8",
-      "section": "3. Self Triaging Reports",
-      "section_id": 4419205421969,
-      "source_sha256": "2b75c0f224badabd3b11979c4ba1fd5d93093ef3424bce7cf6cb4f524421bee8",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/4415200339601",
-      "title": "Lowering Severity",
-      "updated_at": "2024-03-01T20:36:48Z"
+      "updated_at": "2026-12-11T22:24:08Z"
     },
     {
       "body_sha256": "ac2b0a47cf18431e56c5d41cd9db05ece83c7be974f9707fb1b343af9e495170",
@@ -79,38 +31,6 @@
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/4415204381969",
       "title": "Service Level Agreements (SLAs) & Notifications",
       "updated_at": "2026-11-04T23:28:54Z"
-    },
-    {
-      "body_sha256": "aceb6a743e5d588d2a0fb5cbd393207bec049313814ad8f542ae066275ce1a9c",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "5974b492794feb0c6a3736ebdb49860e8a23aff3570dbb4282eba41179472ea3",
-      "created_at": "2021-12-31T16:17:17Z",
-      "id": 4415210994321,
-      "local_path": "categories/5425505980817-for-projects/4415210547729-2-report-page-overview/4415210994321-bug-report-statuses.md",
-      "metadata_sha256": "89c07aca452d10804a96c23a6e508078c550e1d9bce1c1b8b1a588f07d0388eb",
-      "section": "2. Report Page Overview",
-      "section_id": 4415210547729,
-      "source_sha256": "89c07aca452d10804a96c23a6e508078c550e1d9bce1c1b8b1a588f07d0388eb",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/4415210994321",
-      "title": "Bug Report Statuses",
-      "updated_at": "2024-03-01T20:35:53Z"
-    },
-    {
-      "body_sha256": "2e212e13d64b9a894894d5686d57e0879085366d0ecc85809db4037ce7f68bcd",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "4407bfa2da7021aebe77ee16be6ca2645774016472e7aeccf6ac1c4b17f0f1ee",
-      "created_at": "2021-12-31T16:27:21Z",
-      "id": 4415211091985,
-      "local_path": "categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/4415211091985-self-triaging-overview.md",
-      "metadata_sha256": "3fe44a8b0555810ecb1998dba54f5ff11ba46c5a81b249b854e505607d88c76c",
-      "section": "3. Self Triaging Reports",
-      "section_id": 4419205421969,
-      "source_sha256": "3fe44a8b0555810ecb1998dba54f5ff11ba46c5a81b249b854e505607d88c76c",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/4415211091985",
-      "title": "Self Triaging Overview",
-      "updated_at": "2026-06-25T17:11:41Z"
     },
     {
       "body_sha256": "f70e714a96243db08424d662f726f26995daa38e4d66fb5da27a7b12de5020b5",
@@ -159,22 +79,6 @@
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/4419189405329",
       "title": "Issuing Payouts",
       "updated_at": "2026-05-05T22:48:01Z"
-    },
-    {
-      "body_sha256": "0389882fff7f61ea0dcb93b04072e279a1969f18de6079e68e73ba610e38cb96",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "0f6206693afe94001e5b4f8e942c80c8b1a915c28634bd499dfa6329370101ed",
-      "created_at": "2022-01-31T18:16:57Z",
-      "id": 4419205950097,
-      "local_path": "categories/5425505980817-for-projects/4415200196369-4-mediation/4419205950097-how-when-to-request-help.md",
-      "metadata_sha256": "ecb369a048d09cf65553132ef0132bc19d575ce2f4a892471a05abc38dbba743",
-      "section": "4. Mediation",
-      "section_id": 4415200196369,
-      "source_sha256": "ecb369a048d09cf65553132ef0132bc19d575ce2f4a892471a05abc38dbba743",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/4419205950097",
-      "title": "How & When to Request Help",
-      "updated_at": "2026-07-18T09:02:56Z"
     },
     {
       "body_sha256": "d01ff926bb0242ece73c2470073289e84d777ee3d6d91ef9037e7f0f116791fa",
@@ -241,22 +145,6 @@
       "updated_at": "2026-10-25T19:57:19Z"
     },
     {
-      "body_sha256": "ae14e56de647ee049a34535511a566a96c5bc43702d674aa160b39d70d2b1dc9",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "8de5ae817705185c5ace6fde142d0f4590a83f324d62a8940c1347559743132e",
-      "created_at": "2022-06-30T09:19:26Z",
-      "id": 7268746277393,
-      "local_path": "categories/5425505980817-for-projects/12718465816593-1-getting-started/7268746277393-pagerduty-notification-system-setup.md",
-      "metadata_sha256": "eb657974f73201d8b48896773cad8275be3ca00ba896b412bf6ed0075f6d0fe4",
-      "section": "1. Getting Started",
-      "section_id": 12718465816593,
-      "source_sha256": "eb657974f73201d8b48896773cad8275be3ca00ba896b412bf6ed0075f6d0fe4",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/7268746277393",
-      "title": "PagerDuty Notification System Setup",
-      "updated_at": "2025-10-02T11:24:46Z"
-    },
-    {
       "body_sha256": "8807334eaca3e1a8f80294fd86c376d1309a31ac8af013eebe20356b456f06b2",
       "category": "For Projects",
       "category_id": 5425505980817,
@@ -273,22 +161,6 @@
       "updated_at": "2026-06-23T02:08:25Z"
     },
     {
-      "body_sha256": "e133f2e2477c67fc013227d7492e78ab1042d52c8b54ecdeb35d993fbf2ae74d",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "ca09f709dd2477cf157ac969f0ba968aaa9eb99218de4977d8a3eb9ef9cefce8",
-      "created_at": "2022-07-19T20:03:39Z",
-      "id": 7762766629649,
-      "local_path": "categories/5425505980817-for-projects/5425540903569-faqs/7762766629649-onboarding-faqs.md",
-      "metadata_sha256": "abeccf25ffd24350a3866917cd5c0ef593ffa45a901e485af513fad51b970904",
-      "section": "FAQs",
-      "section_id": 5425540903569,
-      "source_sha256": "abeccf25ffd24350a3866917cd5c0ef593ffa45a901e485af513fad51b970904",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/7762766629649",
-      "title": "Onboarding FAQs",
-      "updated_at": "2023-10-26T19:18:39Z"
-    },
-    {
       "body_sha256": "bf34d4691862afb01ee665f13a21cb9b56149ead2e1d9e90c5ce0fbe39455123",
       "category": "For Projects",
       "category_id": 5425505980817,
@@ -296,29 +168,13 @@
       "created_at": "2022-07-19T20:11:50Z",
       "id": 7762933676177,
       "local_path": "categories/5425505980817-for-projects/5425540903569-faqs/7762933676177-bug-bounty-program-and-report-faqs.md",
-      "metadata_sha256": "258c5f126a459f0e9dfaf0d7dad14a6e3374da1651b43cba9d92c0962c85dbfa",
+      "metadata_sha256": "d6764f91e6bb93e8f992edbf27f2eb3d04e4bbb6d0807b65e327b2374ab44cdc",
       "section": "FAQs",
       "section_id": 5425540903569,
-      "source_sha256": "258c5f126a459f0e9dfaf0d7dad14a6e3374da1651b43cba9d92c0962c85dbfa",
+      "source_sha256": "d6764f91e6bb93e8f992edbf27f2eb3d04e4bbb6d0807b65e327b2374ab44cdc",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/7762933676177",
       "title": "Bug Bounty Program and Report FAQs",
-      "updated_at": "2026-08-14T17:26:26Z"
-    },
-    {
-      "body_sha256": "369ff367d41998dbd16bef6fd37fc60d3fab30cac72ede05de68d2cbd6973440",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "f15bfeeca1f853ae6eec2c93b9c45ba4004c67de9561f393367eff14f2bec6ad",
-      "created_at": "2022-07-19T20:13:46Z",
-      "id": 7762956000913,
-      "local_path": "categories/5425505980817-for-projects/5425540903569-faqs/7762956000913-working-with-whitehats-and-immunefi-faqs.md",
-      "metadata_sha256": "9a5cc74fb056e233685acd26d59b17d2e31b63655262a24ecf5b79493afdbdb8",
-      "section": "FAQs",
-      "section_id": 5425540903569,
-      "source_sha256": "9a5cc74fb056e233685acd26d59b17d2e31b63655262a24ecf5b79493afdbdb8",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/7762956000913",
-      "title": "Working with Whitehats and Immunefi FAQs",
-      "updated_at": "2026-06-26T06:44:00Z"
+      "updated_at": "2026-12-07T16:39:55Z"
     },
     {
       "body_sha256": "021a7770fcb0acd8bfdf4f89226388b14a2ebbe776915be6d0928079fa9e69ab",
@@ -353,22 +209,6 @@
       "updated_at": "2026-06-24T12:21:19Z"
     },
     {
-      "body_sha256": "442de3f2162f1b63923fed88664906e9459486410583370a5ac836d5fdf830f7",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "a1b2c2a368c97609a18745fb3e59040bfbb2d2a0b8454cf17fffa48990e446d3",
-      "created_at": "2022-08-24T21:34:55Z",
-      "id": 8620623018769,
-      "local_path": "categories/5425505980817-for-projects/4465271987729-5-reward-payments/8620623018769-goodwill-payouts.md",
-      "metadata_sha256": "3826e907e70528c16bf1dd8d93b9724dd070a5fbfd0702afaa68abb0839f3c55",
-      "section": "5. Reward Payments",
-      "section_id": 4465271987729,
-      "source_sha256": "3826e907e70528c16bf1dd8d93b9724dd070a5fbfd0702afaa68abb0839f3c55",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/8620623018769",
-      "title": "Goodwill Payouts",
-      "updated_at": "2026-09-16T01:15:03Z"
-    },
-    {
       "body_sha256": "87c5bbb55dbdaa2e17c9e5217754a2b63b647a8670380d3b52aabec325945a96",
       "category": "For Whitehats",
       "category_id": 5425506638353,
@@ -383,22 +223,6 @@
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/8815559012113",
       "title": "Post-Report Reviews",
       "updated_at": "2023-10-05T00:10:34Z"
-    },
-    {
-      "body_sha256": "115592922b6c0582eb58ebc446eff1d26fab479ca89aee93530c4d116a66e5e2",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "f6489d59435aa092c5b3ba5166587dbf26f94bcbaecc3fca8c4b4856caced7a6",
-      "created_at": "2022-09-22T10:24:00Z",
-      "id": 9309645440273,
-      "local_path": "categories/5425505980817-for-projects/12718465816593-1-getting-started/9309645440273-automated-filtering.md",
-      "metadata_sha256": "b180646fc2c71369226f5242d72bc38aed2daf2ec276971cad6fca4bba6c5faa",
-      "section": "1. Getting Started",
-      "section_id": 12718465816593,
-      "source_sha256": "b180646fc2c71369226f5242d72bc38aed2daf2ec276971cad6fca4bba6c5faa",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/9309645440273",
-      "title": "Automated Filtering",
-      "updated_at": "2024-03-01T20:35:26Z"
     },
     {
       "body_sha256": "539324c5def66789190cbb386951513a3333ea56f2a38128183880b7678a6a74",
@@ -424,13 +248,13 @@
       "created_at": "2022-10-18T10:12:08Z",
       "id": 9946217628561,
       "local_path": "categories/5425506638353-for-whitehats/18488072722705-i-ve-spotted-a-bug/9946217628561-proof-of-concept-poc-guidelines-and-rules.md",
-      "metadata_sha256": "fb36c3913440cfecd97ec9cef87cd14d14d5b41a1c825250526c3ea65892e648",
+      "metadata_sha256": "af86edfc3fff82c428d59af7536b8484fc5d0ee9f44447400854a20612143549",
       "section": "I've Spotted A Bug",
       "section_id": 18488072722705,
-      "source_sha256": "fb36c3913440cfecd97ec9cef87cd14d14d5b41a1c825250526c3ea65892e648",
+      "source_sha256": "af86edfc3fff82c428d59af7536b8484fc5d0ee9f44447400854a20612143549",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/9946217628561",
       "title": "Proof of Concept (PoC) Guidelines and Rules",
-      "updated_at": "2026-11-04T05:18:04Z"
+      "updated_at": "2026-12-11T07:55:32Z"
     },
     {
       "body_sha256": "9b51d83ff84b19807e1840f23b96268d116cc831ed7cdecd2cb6971e2b9eb328",
@@ -463,22 +287,6 @@
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/10644746170897",
       "title": "Report Closed for Private Known Issues",
       "updated_at": "2026-10-08T09:43:24Z"
-    },
-    {
-      "body_sha256": "c6fb9bf9cf662dbb106a8fe57e86fed5deef6b3b82afa279b9faa7ad4da1b43a",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "91f6a9c9ba82f278556441d4b668a4ea661c30b3aca1b1b3398998998bcb9af1",
-      "created_at": "2022-12-28T23:50:04Z",
-      "id": 11762775894673,
-      "local_path": "categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/11762775894673-self-reporting-bugs-and-closing-reports-with-known-issues.md",
-      "metadata_sha256": "a149ea341730af8cf169a45ad977747deaf349db3670fca60d3f067bb22f6676",
-      "section": "3. Self Triaging Reports",
-      "section_id": 4419205421969,
-      "source_sha256": "a149ea341730af8cf169a45ad977747deaf349db3670fca60d3f067bb22f6676",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/11762775894673",
-      "title": "Self-reporting Bugs and Closing Reports with Known Issues",
-      "updated_at": "2025-01-23T00:00:34Z"
     },
     {
       "body_sha256": "1ee28806b665b57a04ebb7d4a60721f16ef5be9fb1b11017c4c8cef5040743d9",
@@ -545,38 +353,6 @@
       "updated_at": "2026-09-04T15:29:47Z"
     },
     {
-      "body_sha256": "eeb4f45aa1efa81fea9fa36f1ee34e7b746b38eb50554a6a8e6e4810c6acce67",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "6101d09fef413d88ef17f88c81666444ab88d236ccd1e247c9c7849fd7b39a1c",
-      "created_at": "2023-02-03T18:04:14Z",
-      "id": 12715960668049,
-      "local_path": "categories/5425505980817-for-projects/6182693297937-feature-updates/12715960668049-email-notification-thread-collapsing.md",
-      "metadata_sha256": "8028ad6a54cc166e1969908f160e5753fded00bdd9da4149cdeffec673f72fb8",
-      "section": "Feature Updates",
-      "section_id": 6182693297937,
-      "source_sha256": "8028ad6a54cc166e1969908f160e5753fded00bdd9da4149cdeffec673f72fb8",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/12715960668049",
-      "title": "Email Notification Thread Collapsing",
-      "updated_at": "2023-02-03T18:04:32Z"
-    },
-    {
-      "body_sha256": "4a7fcaa66c0c76cfeb67f9bf6f20dc147802b6cf4a53b04c599a4db51e67ebea",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "f2d2749d3795d876ac1b1f9552128eb9f8e3da703a99ff169285f1324ec6c090",
-      "created_at": "2023-02-03T21:04:44Z",
-      "id": 12718730972305,
-      "local_path": "categories/5425505980817-for-projects/12718465816593-1-getting-started/12718730972305-processing-bug-reports-and-reward-payouts-overview.md",
-      "metadata_sha256": "dc4820631fbadbd86441fe6421209f9224f8848bc5b1071c0ed7abd506b54953",
-      "section": "1. Getting Started",
-      "section_id": 12718465816593,
-      "source_sha256": "dc4820631fbadbd86441fe6421209f9224f8848bc5b1071c0ed7abd506b54953",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/12718730972305",
-      "title": "Processing Bug Reports and Reward Payouts Overview",
-      "updated_at": "2026-08-20T12:57:20Z"
-    },
-    {
       "body_sha256": "f0b61ec04f7430611bf120534d442a3ea495bc7bfd78ecb90e2a9f2f5518314c",
       "category": "For Projects",
       "category_id": 5425505980817,
@@ -607,22 +383,6 @@
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/12881661313937",
       "title": "Bug Reports that Exploit External Dependencies Resulting in Directly Exploitable Impacts on the Project",
       "updated_at": "2026-06-23T02:08:25Z"
-    },
-    {
-      "body_sha256": "c5e49adbac9feb96e529de2e0a17fa855d8a7ea3b176a27dfe0ee9cc03a19f5d",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "4f5f83dd84edbea36e43d56f5a27a6b5c31a622b2354f8fdc382e4d8854eed95",
-      "created_at": "2023-02-23T19:53:46Z",
-      "id": 13240918033425,
-      "local_path": "categories/5425505980817-for-projects/4419205421969-3-self-triaging-reports/13240918033425-re-opening-closed-submissions.md",
-      "metadata_sha256": "6b0ce54f18889e28796f264977bfce9494816c57b14f7e419f1c9f100a6bad47",
-      "section": "3. Self Triaging Reports",
-      "section_id": 4419205421969,
-      "source_sha256": "6b0ce54f18889e28796f264977bfce9494816c57b14f7e419f1c9f100a6bad47",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/13240918033425",
-      "title": "Re-opening Closed Submissions",
-      "updated_at": "2024-03-01T20:36:48Z"
     },
     {
       "body_sha256": "11b986254a0ab163903ef95ae3679803bd0ee2542442f5ce27ba9e8f10188840",
@@ -721,22 +481,6 @@
       "updated_at": "2025-01-11T00:27:29Z"
     },
     {
-      "body_sha256": "5c875f89e325c46258ba0cbbb6fbd12e03498f7efcc0f1ca032edad029ef97f8",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "d1a57da6acf6063fc348272cc5958531327074fba53090875a7e98fcdca9b137",
-      "created_at": "2023-04-05T03:38:10Z",
-      "id": 14300108544401,
-      "local_path": "categories/5425505980817-for-projects/6182693297937-feature-updates/14300108544401-post-report-reviews.md",
-      "metadata_sha256": "139ca863a68fd47bdd7d111ab118b5f10d51f9a66776e855033ac44fbdc8b8d5",
-      "section": "Feature Updates",
-      "section_id": 6182693297937,
-      "source_sha256": "139ca863a68fd47bdd7d111ab118b5f10d51f9a66776e855033ac44fbdc8b8d5",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/14300108544401",
-      "title": "Post-Report Reviews",
-      "updated_at": "2024-03-01T20:38:38Z"
-    },
-    {
       "body_sha256": "a08eed443a81bb20cac8535875929c89dfd947bf564e058a2be53cb478af1af5",
       "category": "For Whitehats",
       "category_id": 5425506638353,
@@ -776,13 +520,13 @@
       "created_at": "2023-04-12T19:15:59Z",
       "id": 14493487499153,
       "local_path": "categories/5425506638353-for-whitehats/18723075967761-bug-report-was-closed/14493487499153-duplicate-reports.md",
-      "metadata_sha256": "2c69de0d568c9289d850fdc8c4756837fc2665acbba7ae34eb17a164eff7f9f4",
+      "metadata_sha256": "5a125ce44658955bfbd28a7e369fe7f20f0814270a2843a1c8b903424b637813",
       "section": "Bug Report Was Closed",
       "section_id": 18723075967761,
-      "source_sha256": "2c69de0d568c9289d850fdc8c4756837fc2665acbba7ae34eb17a164eff7f9f4",
+      "source_sha256": "5a125ce44658955bfbd28a7e369fe7f20f0814270a2843a1c8b903424b637813",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/14493487499153",
       "title": "Duplicate Reports",
-      "updated_at": "2026-11-05T11:49:19Z"
+      "updated_at": "2026-11-29T00:42:28Z"
     },
     {
       "body_sha256": "f838b3ac86554802fc997cee169e3d92e417098779f73b19fa01fc01d4bc795b",
@@ -833,36 +577,20 @@
       "updated_at": "2026-11-27T00:14:29Z"
     },
     {
-      "body_sha256": "5b9ab32fc659457651f8c7155a121264f0ca2a7a10127c58c3fc10853f8a6425",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "9d322d8bc3deb57be8787a50444392fc43a739a4c005660eb231a34d8c6550e2",
-      "created_at": "2023-07-05T18:34:40Z",
-      "id": 16752800332177,
-      "local_path": "categories/5425505980817-for-projects/4415200196369-4-mediation/16752800332177-mediation.md",
-      "metadata_sha256": "89874d07f092ab7b4381a0db332f3cc24fb7e1de6c2d577d87d1347394cf3aaa",
-      "section": "4. Mediation",
-      "section_id": 4415200196369,
-      "source_sha256": "89874d07f092ab7b4381a0db332f3cc24fb7e1de6c2d577d87d1347394cf3aaa",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/16752800332177",
-      "title": "Mediation",
-      "updated_at": "2026-11-17T13:01:32Z"
-    },
-    {
-      "body_sha256": "fea3460df9cc9e47d972f1f6fe9768dc5021391300d36509835df7918db0af66",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "a1733d0f069e66b23a8ad0e11be241eba6de52f61f3b43892c7efb7f58cc913a",
+      "body_sha256": "fe3f51a9b9e52638fa1b98584872d40f5fea3c1a78c65436f2343013409f8b1f",
+      "category": "For Whitehats",
+      "category_id": 5425506638353,
+      "content_sha256": "80a39d2b30db95b08c12edecfe822038cdac3127e2b21cf512085f13f05cd81c",
       "created_at": "2023-07-07T17:32:28Z",
       "id": 16812282870545,
-      "local_path": "categories/5425505980817-for-projects/4415210547729-2-report-page-overview/16812282870545-whitehat-level-and-analytics.md",
-      "metadata_sha256": "91b1f76a51eb9d0b8cb5198c0c3e09b572d11bf1b1613ccd5b40c609992285c5",
-      "section": "2. Report Page Overview",
-      "section_id": 4415210547729,
-      "source_sha256": "91b1f76a51eb9d0b8cb5198c0c3e09b572d11bf1b1613ccd5b40c609992285c5",
+      "local_path": "categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/16812282870545-understanding-your-accuracy-score.md",
+      "metadata_sha256": "bcbdadeb6dd0c0696e57d546d05c33eb68e05a4746fece0e3f0426d8a7207a29",
+      "section": "Novice Security Researcher FAQ",
+      "section_id": 48032014434193,
+      "source_sha256": "bcbdadeb6dd0c0696e57d546d05c33eb68e05a4746fece0e3f0426d8a7207a29",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/16812282870545",
-      "title": "Whitehat Level and Analytics",
-      "updated_at": "2026-10-18T00:22:56Z"
+      "title": "Understanding your accuracy score",
+      "updated_at": "2026-12-14T11:20:26Z"
     },
     {
       "body_sha256": "54df376795a142138a47277978f29df98a69bd66e84483e7c8c4a1406d263689",
@@ -952,13 +680,13 @@
       "created_at": "2023-08-01T19:27:57Z",
       "id": 17455102268305,
       "local_path": "categories/17636391158033-policies/18488140853905-feasibility-limitations/17455102268305-when-is-an-impactful-attack-downgraded-to-griefing.md",
-      "metadata_sha256": "f296b6b099aaf1b5aa6d1be2c47a523785b19ba29be853aa849ecd0a3b90727f",
+      "metadata_sha256": "1fce9104b77bd4b64dc00fa83251e5aeff287992683ecd72a67ba96c9e64a6f7",
       "section": "Feasibility Limitations",
       "section_id": 18488140853905,
-      "source_sha256": "f296b6b099aaf1b5aa6d1be2c47a523785b19ba29be853aa849ecd0a3b90727f",
+      "source_sha256": "1fce9104b77bd4b64dc00fa83251e5aeff287992683ecd72a67ba96c9e64a6f7",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/17455102268305",
       "title": "When Is An Impactful Attack Downgraded To Griefing?",
-      "updated_at": "2026-11-07T05:17:02Z"
+      "updated_at": "2026-12-08T02:07:42Z"
     },
     {
       "body_sha256": "f02dc244f039c0d57559d73f883ffa488fe1ea34a9ce89a8b60b9d5a6e6cc44d",
@@ -1089,22 +817,6 @@
       "updated_at": "2026-09-11T18:09:22Z"
     },
     {
-      "body_sha256": "b17f13721cacd8c3982184d10332cd8f6602f9b301f3580a37020833e889269a",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "2b51738cf1647f80b80c123e266342a24232945b48d87d7f2f8af7dcfefffbde",
-      "created_at": "2023-09-01T19:19:34Z",
-      "id": 18233853887761,
-      "local_path": "categories/5425505980817-for-projects/5425540903569-faqs/18233853887761-vaults-system-faq.md",
-      "metadata_sha256": "69a6447b2ddf8f096b23fcfd48e95baadef6a55aa751e29419086658b662ea26",
-      "section": "FAQs",
-      "section_id": 5425540903569,
-      "source_sha256": "69a6447b2ddf8f096b23fcfd48e95baadef6a55aa751e29419086658b662ea26",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/18233853887761",
-      "title": "Vaults System FAQ",
-      "updated_at": "2026-09-15T12:40:20Z"
-    },
-    {
       "body_sha256": "355fa21e0005beec0e39f36ffe569c5fe246f268548ea238aded2b2de561d695",
       "category": "For Whitehats",
       "category_id": 5425506638353,
@@ -1112,13 +824,13 @@
       "created_at": "2023-09-05T22:29:33Z",
       "id": 18327648101649,
       "local_path": "categories/5425506638353-for-whitehats/18327659759761-payment-processing/18327648101649-kyc-requirements.md",
-      "metadata_sha256": "0ae446525be79732979327866c3314669ceed304ac2d8f575e40292faa3b6f7c",
+      "metadata_sha256": "f54daa3205d4c199d4a4f2098cc7c37323d06a793c2bc7caee353364e9fa73f5",
       "section": "Payment Processing",
       "section_id": 18327659759761,
-      "source_sha256": "0ae446525be79732979327866c3314669ceed304ac2d8f575e40292faa3b6f7c",
+      "source_sha256": "f54daa3205d4c199d4a4f2098cc7c37323d06a793c2bc7caee353364e9fa73f5",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/18327648101649",
       "title": "KYC requirements",
-      "updated_at": "2026-09-29T03:21:44Z"
+      "updated_at": "2026-12-14T15:13:12Z"
     },
     {
       "body_sha256": "bf2550cf7f04491f90edd5ab278bbf282489bd3ea4918ed89b68fb064850b13d",
@@ -1304,13 +1016,13 @@
       "created_at": "2023-09-21T23:24:33Z",
       "id": 18751758791313,
       "local_path": "categories/5425506638353-for-whitehats/48034417973905-getting-started-account-setup/18751758791313-i-need-support-who-can-i-contact.md",
-      "metadata_sha256": "767f8b129684eb19aa3aee994c2d0c8bebacb6849c9754889508b0e57f69eb39",
+      "metadata_sha256": "d3b6505d553850603db97c6c95fe374840c81898f4956d4dce59f9dd7915f728",
       "section": "Getting Started - Account Setup",
       "section_id": 48034417973905,
-      "source_sha256": "767f8b129684eb19aa3aee994c2d0c8bebacb6849c9754889508b0e57f69eb39",
+      "source_sha256": "d3b6505d553850603db97c6c95fe374840c81898f4956d4dce59f9dd7915f728",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/18751758791313",
       "title": "I need support, who can I contact?",
-      "updated_at": "2026-11-20T23:51:55Z"
+      "updated_at": "2026-12-14T14:22:48Z"
     },
     {
       "body_sha256": "6374c94e929d8acd4eb21a61d115cd39d550cc31c44058eff5067d650a19190f",
@@ -1441,36 +1153,20 @@
       "updated_at": "2024-03-01T20:36:48Z"
     },
     {
-      "body_sha256": "94fa8c9dca0efc40445a0229c17acab785fef3d0bcb01c86cc80b35f43d0a8cd",
+      "body_sha256": "ff6519c8c889ed75a68d51d805a3cd97d5a3e5533622d08a3926cf8879bf1d63",
       "category": "For Projects",
       "category_id": 5425505980817,
-      "content_sha256": "4424532e5b84215f047288c69a2b27a290934a6e88d21b6f97ff363720640407",
+      "content_sha256": "e22d6e7ad33a708b2c71bee916f51afb3c4e693dbfc0bce1bacf1f9ff4cf1324",
       "created_at": "2023-11-09T21:49:15Z",
       "id": 20028806117009,
       "local_path": "categories/5425505980817-for-projects/6182693297937-feature-updates/20028806117009-managed-triaging.md",
-      "metadata_sha256": "2b6aca6ae0d51b6e0e7ee6f31517e1126e5cfc04475766805b2eee2ce8228f76",
+      "metadata_sha256": "1adf2c910ac8fc84c5b3c71a6ec100db27514ae2d0365c7b652d0e91c63c0e57",
       "section": "Feature Updates",
       "section_id": 6182693297937,
-      "source_sha256": "2b6aca6ae0d51b6e0e7ee6f31517e1126e5cfc04475766805b2eee2ce8228f76",
+      "source_sha256": "1adf2c910ac8fc84c5b3c71a6ec100db27514ae2d0365c7b652d0e91c63c0e57",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/20028806117009",
       "title": "Managed Triaging",
-      "updated_at": "2023-11-14T14:15:49Z"
-    },
-    {
-      "body_sha256": "026d5df726cd72c8efb17da6b004d76c680eec61109aaf89c610438950015bca",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "23857a20b14cde14ce69635a1672dd032e5e231d68c4e940241d2862bd974f16",
-      "created_at": "2023-11-16T17:46:11Z",
-      "id": 20205029448849,
-      "local_path": "categories/5425505980817-for-projects/6182693297937-feature-updates/20205029448849-user-roles.md",
-      "metadata_sha256": "0827d774e7ed109b6a3a41ecda9a6361cea68219163e3629c916aaa77fc8a5e3",
-      "section": "Feature Updates",
-      "section_id": 6182693297937,
-      "source_sha256": "0827d774e7ed109b6a3a41ecda9a6361cea68219163e3629c916aaa77fc8a5e3",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/20205029448849",
-      "title": "User Roles",
-      "updated_at": "2026-04-27T12:35:50Z"
+      "updated_at": "2026-12-16T09:12:10Z"
     },
     {
       "body_sha256": "785183a4886a69346e843efaff90a7ab57b071de68765bab23caa5a305c65b17",
@@ -1489,22 +1185,6 @@
       "updated_at": "2025-04-08T02:41:46Z"
     },
     {
-      "body_sha256": "39feec0959530295dfc6cec5f708a533b007a3fd32c32edb77059196c0543c50",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "27d13c20a73a1af093fe7b03ba18892ceaf804b1fe4263b7a83a4b56a38063d7",
-      "created_at": "2023-11-20T20:19:44Z",
-      "id": 20300070408593,
-      "local_path": "categories/5425505980817-for-projects/6182693297937-feature-updates/20300070408593-dashboard-view-and-filter-updates.md",
-      "metadata_sha256": "40111431c46d55911c03a6de56be25c97c9ecf1e534953afe6236a8664f36700",
-      "section": "Feature Updates",
-      "section_id": 6182693297937,
-      "source_sha256": "40111431c46d55911c03a6de56be25c97c9ecf1e534953afe6236a8664f36700",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/20300070408593",
-      "title": "Dashboard View and Filter Updates",
-      "updated_at": "2024-01-31T19:25:35Z"
-    },
-    {
       "body_sha256": "fed96a87bffdf5ca2ca3587f8216e6b56e7d601678c55abfcde5ad099d6f8a7a",
       "category": "For Whitehats",
       "category_id": 5425506638353,
@@ -1512,29 +1192,13 @@
       "created_at": "2023-11-27T22:33:06Z",
       "id": 20484945724945,
       "local_path": "categories/5425506638353-for-whitehats/48034417973905-getting-started-account-setup/20484945724945-connecting-your-account-to-discord.md",
-      "metadata_sha256": "4f7441d3adeb2e1f64bae948bf7e9c9baf5dc87ac52fadb54363c924ff622c7a",
+      "metadata_sha256": "068d68d75fcd1edd9765be3f3d8f44bf7f3af984a94b77ce33680593b97102b4",
       "section": "Getting Started - Account Setup",
       "section_id": 48034417973905,
-      "source_sha256": "4f7441d3adeb2e1f64bae948bf7e9c9baf5dc87ac52fadb54363c924ff622c7a",
+      "source_sha256": "068d68d75fcd1edd9765be3f3d8f44bf7f3af984a94b77ce33680593b97102b4",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/20484945724945",
       "title": "Connecting Your Account to Discord",
-      "updated_at": "2026-10-29T13:41:59Z"
-    },
-    {
-      "body_sha256": "2468c2777daa82ff2e3fc5ecfc2c6438a9f7945e5c4b4417aac81e6f55a5cb2d",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "73929fc68479dee9fc52e656f0a35d308e07209c68659e642770a01f1e8940f0",
-      "created_at": "2023-11-27T22:36:32Z",
-      "id": 20484993690769,
-      "local_path": "categories/5425505980817-for-projects/12718465816593-1-getting-started/20484993690769-how-to-customize-email-notification-settings.md",
-      "metadata_sha256": "7f9e3ca843d2efd80dae7b5ce2c1c2454f3eac091e3a55a35b189340e0d92540",
-      "section": "1. Getting Started",
-      "section_id": 12718465816593,
-      "source_sha256": "7f9e3ca843d2efd80dae7b5ce2c1c2454f3eac091e3a55a35b189340e0d92540",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/20484993690769",
-      "title": "How to Customize Email Notification Settings",
-      "updated_at": "2026-09-24T10:08:51Z"
+      "updated_at": "2026-12-02T02:42:56Z"
     },
     {
       "body_sha256": "1ed3826eafb03e9fb74fabb565cc509f191a534021de6e71806ef83e6a7047ec",
@@ -1649,22 +1313,6 @@
       "updated_at": "2025-04-08T02:41:15Z"
     },
     {
-      "body_sha256": "7470b98e4b3e5258871fa79c77bc2073ef807ce5e93efa7fcbb96e767d480b50",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "7cf158768183a91778e7f82dbfb4995cf5edfbcd3e7c676b6360d2e17ba32007",
-      "created_at": "2024-04-10T21:01:10Z",
-      "id": 24086398852625,
-      "local_path": "categories/5425505980817-for-projects/6182693297937-feature-updates/24086398852625-sign-on-with-google.md",
-      "metadata_sha256": "1fdceb7996b9531c9be674ae99aa1171740e70d8d68107273bf170edb1b67b6e",
-      "section": "Feature Updates",
-      "section_id": 6182693297937,
-      "source_sha256": "1fdceb7996b9531c9be674ae99aa1171740e70d8d68107273bf170edb1b67b6e",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/24086398852625",
-      "title": "Sign-On with Google",
-      "updated_at": "2026-05-19T21:34:27Z"
-    },
-    {
       "body_sha256": "eff9f155280d923dae2ca57a4390cec9161d9094b51fb096df90a4586425c597",
       "category": "For Whitehats",
       "category_id": 5425506638353,
@@ -1695,22 +1343,6 @@
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/24665684227857",
       "title": "Alchemix Audit Competition Reward Terms",
       "updated_at": "2025-04-08T02:41:15Z"
-    },
-    {
-      "body_sha256": "795d7f2e085a4ac6c26c8110f88eb43475e658cfad0f39e230c4147c5e4a5f01",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "c4e7fe976cfe5364aeebc25f1a9a53e64ea3ac47a0930f51ebf45c3f50d4682e",
-      "created_at": "2024-05-09T18:21:29Z",
-      "id": 24925027476625,
-      "local_path": "categories/5425505980817-for-projects/6182693297937-feature-updates/24925027476625-organizations.md",
-      "metadata_sha256": "e77b50ab2653bb413b8b7438e8378eb5253a10bf1dda20bcc48d67067a50227d",
-      "section": "Feature Updates",
-      "section_id": 6182693297937,
-      "source_sha256": "e77b50ab2653bb413b8b7438e8378eb5253a10bf1dda20bcc48d67067a50227d",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/24925027476625",
-      "title": "Organizations",
-      "updated_at": "2026-07-02T05:29:50Z"
     },
     {
       "body_sha256": "144696f22640dfa493b7e8bf875439885f8160c9cb2b6e8d82d06dabb7a26125",
@@ -1960,13 +1592,13 @@
       "created_at": "2024-08-08T19:00:29Z",
       "id": 27383440951313,
       "local_path": "categories/17636391158033-policies/18488140853905-feasibility-limitations/27383440951313-attacks-involving-access-to-privileged-addresses-for-smart-contract-impacts.md",
-      "metadata_sha256": "0aed0d87d6b6c67759f88285e4a387a5ebdacc4b44d4686b33308ed868bf243b",
+      "metadata_sha256": "25f16abb7636bd4a16c1f13352481240aad27fa720d52d109b0d75a51a6028f8",
       "section": "Feasibility Limitations",
       "section_id": 18488140853905,
-      "source_sha256": "0aed0d87d6b6c67759f88285e4a387a5ebdacc4b44d4686b33308ed868bf243b",
+      "source_sha256": "25f16abb7636bd4a16c1f13352481240aad27fa720d52d109b0d75a51a6028f8",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/27383440951313",
       "title": "Attacks Involving Access to Privileged Addresses for Smart Contract Impacts",
-      "updated_at": "2025-04-08T03:04:31Z"
+      "updated_at": "2026-12-14T23:34:47Z"
     },
     {
       "body_sha256": "c2654bab62754ca3dc36041a0cd80ed56e979fe618804cb82a168d7fba4fdef2",
@@ -2376,13 +2008,13 @@
       "created_at": "2025-01-10T08:35:56Z",
       "id": 31657285001873,
       "local_path": "categories/17636391158033-policies/25655339210385-audit-competition-attackathon-and-invite-only-policies/31657285001873-standardized-competition-reward-terms.md",
-      "metadata_sha256": "c3c3f7b608ee5e3116977ad071ba78c3a36f952d3689a351c9526429eb2b731b",
+      "metadata_sha256": "837419badad2c61e599300cbfcff55542b34ac459e88e0bea81d23b175e76365",
       "section": "Audit Competition, Attackathon, and Invite-Only Policies",
       "section_id": 25655339210385,
-      "source_sha256": "c3c3f7b608ee5e3116977ad071ba78c3a36f952d3689a351c9526429eb2b731b",
+      "source_sha256": "837419badad2c61e599300cbfcff55542b34ac459e88e0bea81d23b175e76365",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/31657285001873",
       "title": "Standardized Competition Reward Terms",
-      "updated_at": "2026-11-24T16:21:58Z"
+      "updated_at": "2026-12-08T21:57:28Z"
     },
     {
       "body_sha256": "379f886cf54910dba3e859386768b9a071dfa54d14d96ec23f6fe76196cbbe3e",
@@ -2440,13 +2072,13 @@
       "created_at": "2025-01-30T17:51:31Z",
       "id": 32264466580497,
       "local_path": "categories/17636391158033-policies/25655339210385-audit-competition-attackathon-and-invite-only-policies/32264466580497-kyc-process-for-audit-competitions.md",
-      "metadata_sha256": "6bddc32992ab30ec18cf67e70afae272285bccd95555451fcc08b50812fe1366",
+      "metadata_sha256": "04dd16f5585eb638195158e00e574a71b44a9ecd230f4288c6189db415967567",
       "section": "Audit Competition, Attackathon, and Invite-Only Policies",
       "section_id": 25655339210385,
-      "source_sha256": "6bddc32992ab30ec18cf67e70afae272285bccd95555451fcc08b50812fe1366",
+      "source_sha256": "04dd16f5585eb638195158e00e574a71b44a9ecd230f4288c6189db415967567",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/32264466580497",
       "title": "KYC Process for Audit Competitions",
-      "updated_at": "2026-06-24T12:45:14Z"
+      "updated_at": "2026-12-14T15:13:24Z"
     },
     {
       "body_sha256": "28e65bb394df28b6ee284d78def2ba11a8835dc53c8212dfedf166aec4e75f6d",
@@ -2529,22 +2161,6 @@
       "updated_at": "2026-09-29T00:51:20Z"
     },
     {
-      "body_sha256": "f3ac6f148317bca9e1d30794200ac8e39186303b744c5e144911308403ed1191",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "9a1e069bcc6aa1482b7880a79e9c035e1f774a01ca78356175780179a7133b28",
-      "created_at": "2025-05-02T15:50:58Z",
-      "id": 34901762694161,
-      "local_path": "categories/5425505980817-for-projects/6182693297937-feature-updates/34901762694161-asset-management-with-radar.md",
-      "metadata_sha256": "79255d6b952d65c57370c4e170608fa00b40892d598cdc28d8bf2f915204fa25",
-      "section": "Feature Updates",
-      "section_id": 6182693297937,
-      "source_sha256": "79255d6b952d65c57370c4e170608fa00b40892d598cdc28d8bf2f915204fa25",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/34901762694161",
-      "title": "Asset Management with Radar",
-      "updated_at": "2025-05-02T15:51:27Z"
-    },
-    {
       "body_sha256": "7add25eb68d5e55801acc0583f68a87d30ac9bc6201069f106fc9d90e2d86a81",
       "category": "For Whitehats",
       "category_id": 5425506638353,
@@ -2593,22 +2209,6 @@
       "updated_at": "2025-05-23T11:00:22Z"
     },
     {
-      "body_sha256": "52af9565af2f162b13b59a74c19fe97e01710be2119918620330f26eb8aa569a",
-      "category": "For Projects",
-      "category_id": 5425505980817,
-      "content_sha256": "c5b43d5ebff03dc88026878187e534bfd12bf102a1bdaee59008f3cdd1fa9731",
-      "created_at": "2025-10-01T09:19:36Z",
-      "id": 39566008925329,
-      "local_path": "categories/5425505980817-for-projects/12718465816593-1-getting-started/39566008925329-setting-up-2fa-with-yubico-authenticator.md",
-      "metadata_sha256": "36a38fe27d89eb96b90ad47698aa03e71b1131e36afb2d06c34c21a2c9ca5357",
-      "section": "1. Getting Started",
-      "section_id": 12718465816593,
-      "source_sha256": "36a38fe27d89eb96b90ad47698aa03e71b1131e36afb2d06c34c21a2c9ca5357",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/39566008925329",
-      "title": "Setting up 2FA with Yubico Authenticator",
-      "updated_at": "2025-10-01T09:43:23Z"
-    },
-    {
       "body_sha256": "81811f55d46e834368be2835c5bd9a3ab433b87e8731f60b8af3f8e980be76af",
       "category": "Policies",
       "category_id": 17636391158033,
@@ -2616,13 +2216,13 @@
       "created_at": "2025-10-01T10:23:12Z",
       "id": 39568715723409,
       "local_path": "categories/17636391158033-policies/20711989096081-general-policies/39568715723409-updated-submission-rules.md",
-      "metadata_sha256": "5fbfffb19b1aa8c3a0168360e19e991b0d387d18683e0422dcee2ca3d6b7e808",
+      "metadata_sha256": "026b1acee6c1fb427000ab91ef689aa67fa1423b9145e4f429731c886074b73d",
       "section": "General Policies",
       "section_id": 20711989096081,
-      "source_sha256": "5fbfffb19b1aa8c3a0168360e19e991b0d387d18683e0422dcee2ca3d6b7e808",
+      "source_sha256": "026b1acee6c1fb427000ab91ef689aa67fa1423b9145e4f429731c886074b73d",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/39568715723409",
       "title": "Updated Submission Rules",
-      "updated_at": "2026-11-20T04:36:09Z"
+      "updated_at": "2026-12-16T13:24:50Z"
     },
     {
       "body_sha256": "3f9791de979b272c21294ac326b548ed04825c924227e3273e4face192d010b2",
@@ -2648,13 +2248,13 @@
       "created_at": "2026-01-20T22:03:31Z",
       "id": 43039270280977,
       "local_path": "categories/43039162461201-imu-token/43039200740497-hacker-pledging/43039270280977-what-is-hacker-pledging.md",
-      "metadata_sha256": "3ac51f9c60f19654af140c6b9bce37384dec7b2ec90a5b1e19e288e993a2ffaa",
+      "metadata_sha256": "8a017c048aa4abc45906aa3b4a3caba741d787d6a8f80ff3ed67ce76543c3fe5",
       "section": "Hacker Pledging",
       "section_id": 43039200740497,
-      "source_sha256": "3ac51f9c60f19654af140c6b9bce37384dec7b2ec90a5b1e19e288e993a2ffaa",
+      "source_sha256": "8a017c048aa4abc45906aa3b4a3caba741d787d6a8f80ff3ed67ce76543c3fe5",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/43039270280977",
       "title": "What is Hacker Pledging?",
-      "updated_at": "2026-09-24T09:14:04Z"
+      "updated_at": "2026-11-29T19:49:52Z"
     },
     {
       "body_sha256": "a143b24da1a7cda885d56c3f64c95e16f6f795290ee091dd6a6c0388d7f8a248",
@@ -2680,13 +2280,13 @@
       "created_at": "2026-01-20T22:07:00Z",
       "id": 43039365847825,
       "local_path": "categories/43039162461201-imu-token/43039200740497-hacker-pledging/43039365847825-how-hacker-pledging-rewards-work.md",
-      "metadata_sha256": "61673e7305c4fec331dd3f690a7aa8c5fef2b1b304e61bfba9531036c7965519",
+      "metadata_sha256": "82f64fb9bc9d620f7fa1563ecec981c39d1c9931365cf1f9e56c1afa155111af",
       "section": "Hacker Pledging",
       "section_id": 43039200740497,
-      "source_sha256": "61673e7305c4fec331dd3f690a7aa8c5fef2b1b304e61bfba9531036c7965519",
+      "source_sha256": "82f64fb9bc9d620f7fa1563ecec981c39d1c9931365cf1f9e56c1afa155111af",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/43039365847825",
       "title": "How Hacker Pledging Rewards Work",
-      "updated_at": "2026-03-13T13:28:25Z"
+      "updated_at": "2026-11-29T19:50:45Z"
     },
     {
       "body_sha256": "2916002770541afbc6a23340308f776e9123027a17b71bce5e54429394863a98",
@@ -2776,13 +2376,13 @@
       "created_at": "2026-04-30T16:38:21Z",
       "id": 46251189221521,
       "local_path": "categories/5425506638353-for-whitehats/48034417973905-getting-started-account-setup/46251189221521-proof-of-humanity-verification.md",
-      "metadata_sha256": "09a23a87b6504a54f73fab9930c4b6aad9b4d51b2b00395270874934ae2b1fb1",
+      "metadata_sha256": "fc718add9448a07eb56bee7ae435a9b024f6afedf1fe484c6dfc4a6292621170",
       "section": "Getting Started - Account Setup",
       "section_id": 48034417973905,
-      "source_sha256": "09a23a87b6504a54f73fab9930c4b6aad9b4d51b2b00395270874934ae2b1fb1",
+      "source_sha256": "fc718add9448a07eb56bee7ae435a9b024f6afedf1fe484c6dfc4a6292621170",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/46251189221521",
       "title": "Proof of Humanity Verification",
-      "updated_at": "2026-11-16T05:38:56Z"
+      "updated_at": "2026-12-14T15:12:38Z"
     },
     {
       "body_sha256": "d80930943358ef5f10938fe6fbb33df257272d9dd3f5091c8e397148b5ec6a0f",
@@ -2865,20 +2465,20 @@
       "updated_at": "2026-06-16T15:37:50Z"
     },
     {
-      "body_sha256": "216c126cc78170b1616e6d533f9ec97ed4236f14abb0857abc43135dfdd9a167",
+      "body_sha256": "5d30314ecacdc4798086a650f67df9d0512db0dfb2bcefb59f56e8f508bac807",
       "category": "For Whitehats",
       "category_id": 5425506638353,
-      "content_sha256": "e94860e78819e67496c21c784811a8f00b25d1eee4798c57d2fca6abe1b497d4",
+      "content_sha256": "b836cb3d9593f5affcfcf9f019d054c4752bad6edb1cfca2ec9f938b54a01d5d",
       "created_at": "2026-06-23T12:22:18Z",
       "id": 48032137180689,
       "local_path": "categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/48032137180689-start-here.md",
-      "metadata_sha256": "bb7290f116397cd02c98dca860107da2582cffb1048c4ab5cfcb0a47e8d7b148",
+      "metadata_sha256": "1f7fd6fb519d63062e2e186ac885421abfd76c8f077a0b855c0b35790edd9c77",
       "section": "Novice Security Researcher FAQ",
       "section_id": 48032014434193,
-      "source_sha256": "bb7290f116397cd02c98dca860107da2582cffb1048c4ab5cfcb0a47e8d7b148",
+      "source_sha256": "1f7fd6fb519d63062e2e186ac885421abfd76c8f077a0b855c0b35790edd9c77",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/48032137180689",
       "title": "Start Here",
-      "updated_at": "2026-11-24T10:40:30Z"
+      "updated_at": "2026-12-17T00:17:53Z"
     },
     {
       "body_sha256": "f1ab79bbd988d37bd85ca7018413c0d02687edf428c819c50e2a6fb9a60bf5d6",
@@ -2888,13 +2488,13 @@
       "created_at": "2026-06-23T12:25:40Z",
       "id": 48032261591441,
       "local_path": "categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/48032261591441-identity-verification-proof-of-humanity-to-submit.md",
-      "metadata_sha256": "5a29be2d5f846ebea6d1e7234f216fe4af2a1e5a38fdd6021af9c9d32f359cb8",
+      "metadata_sha256": "0ce4ba29aa3bb25fd9b3071eeb76e22e5f1e209908f7078c46566f831a5b9d30",
       "section": "Novice Security Researcher FAQ",
       "section_id": 48032014434193,
-      "source_sha256": "5a29be2d5f846ebea6d1e7234f216fe4af2a1e5a38fdd6021af9c9d32f359cb8",
+      "source_sha256": "0ce4ba29aa3bb25fd9b3071eeb76e22e5f1e209908f7078c46566f831a5b9d30",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/48032261591441",
       "title": "Identity verification (proof-of-humanity to submit)",
-      "updated_at": "2026-11-24T11:07:33Z"
+      "updated_at": "2026-12-04T09:41:58Z"
     },
     {
       "body_sha256": "7fb2df4bc5a8d77dc5812b4be71abaeb4c85bb0e4d37e34e9fd5cbf3fd58a7f0",
@@ -2984,13 +2584,13 @@
       "created_at": "2026-06-24T13:13:45Z",
       "id": 48074257346961,
       "local_path": "categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/48074257346961-novice-support-how-to-get-support-with-mava.md",
-      "metadata_sha256": "5fc185b8719a2aadcfacffc327fef6837b21e92b6a077750ba9b24defe9a2d35",
+      "metadata_sha256": "d19c2b3e527e85de804b28f76b3b1a8bf5232d7aa06b5455e4e482dbcfc3ecdf",
       "section": "Novice Security Researcher FAQ",
       "section_id": 48032014434193,
-      "source_sha256": "5fc185b8719a2aadcfacffc327fef6837b21e92b6a077750ba9b24defe9a2d35",
+      "source_sha256": "d19c2b3e527e85de804b28f76b3b1a8bf5232d7aa06b5455e4e482dbcfc3ecdf",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/48074257346961",
       "title": "Novice Support - How to get support with Mava",
-      "updated_at": "2026-11-24T10:40:48Z"
+      "updated_at": "2026-12-11T05:19:41Z"
     },
     {
       "body_sha256": "374819bc0b8128cf8c87c6e6798b0709cf646651ebe395518bbf823783a62f78",
@@ -3032,13 +2632,13 @@
       "created_at": "2026-07-16T20:59:34Z",
       "id": 48851147752081,
       "local_path": "categories/17636391158033-policies/25655339210385-audit-competition-attackathon-and-invite-only-policies/48851147752081-how-audit-competitions-work-rules-and-policies.md",
-      "metadata_sha256": "38a5730d0904fa85f8883a5b2a1c31a7a338a1b00f810359680d38eb0427e1e4",
+      "metadata_sha256": "ff230fe45b15b25d25f0014fc474ce9fe3de2b4832d40971ef3d490103eb6fd8",
       "section": "Audit Competition, Attackathon, and Invite-Only Policies",
       "section_id": 25655339210385,
-      "source_sha256": "38a5730d0904fa85f8883a5b2a1c31a7a338a1b00f810359680d38eb0427e1e4",
+      "source_sha256": "ff230fe45b15b25d25f0014fc474ce9fe3de2b4832d40971ef3d490103eb6fd8",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/48851147752081",
       "title": "How Audit Competitions Work: Rules and Policies",
-      "updated_at": "2026-08-23T16:13:15Z"
+      "updated_at": "2026-12-06T21:54:38Z"
     },
     {
       "body_sha256": "66ccfab874f6c11a184a3a279b5ef1a24f6acf64a8bf48b298176ed38d2a50ce",
@@ -3057,22 +2657,6 @@
       "updated_at": "2026-11-03T16:04:18Z"
     },
     {
-      "body_sha256": "3fbe0f4a31d4acee3d76b6fad70ad3a8c47cc3439bac972048bfc5da2748e700",
-      "category": "For Whitehats",
-      "category_id": 5425506638353,
-      "content_sha256": "80a39d2b30db95b08c12edecfe822038cdac3127e2b21cf512085f13f05cd81c",
-      "created_at": "2026-09-17T06:18:13Z",
-      "id": 50969989367569,
-      "local_path": "categories/5425506638353-for-whitehats/48032014434193-novice-security-researcher-faq/50969989367569-understanding-your-accuracy-score.md",
-      "metadata_sha256": "4da16a8a072bb76f292f6bdfd6b823585ce65bf637cd2627bf270b327d81851f",
-      "section": "Novice Security Researcher FAQ",
-      "section_id": 48032014434193,
-      "source_sha256": "4da16a8a072bb76f292f6bdfd6b823585ce65bf637cd2627bf270b327d81851f",
-      "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/50969989367569",
-      "title": "Understanding your accuracy score",
-      "updated_at": "2026-09-17T06:24:27Z"
-    },
-    {
       "body_sha256": "42c5a3a3a228f43654a207c7116f652cf769634d840f31098bdd2b61f666fd52",
       "category": "For Whitehats",
       "category_id": 5425506638353,
@@ -3089,36 +2673,36 @@
       "updated_at": "2026-10-01T21:33:57Z"
     },
     {
-      "body_sha256": "f94627dcd311945962339c1261a156b22a7546ae05bdc75b966a2fffbc56bf92",
+      "body_sha256": "890e6c56b714030626aad6572560a7c6323eaebf6f37c282ad40293975aa6164",
       "category": "Policies",
       "category_id": 17636391158033,
-      "content_sha256": "19f53b5a4621f15dc40aee24c6b7f00427371c3a4c2a979a6a5278d77719df1b",
+      "content_sha256": "ecd362e5319be49e00a7ab3cf018f53f6a9187583f7949823681c6cc9f28c60f",
       "created_at": "2026-11-02T12:07:15Z",
       "id": 52584478338577,
       "local_path": "categories/17636391158033-policies/20711989096081-general-policies/52584478338577-credits.md",
-      "metadata_sha256": "2c3c326e2b7fd7ad5d800eac5b536328e098804d265ea5100659b41d832a6c28",
+      "metadata_sha256": "a1fd346c32f924f2b739c97fc97d28277937645d3b3e019c3b333b762e78e082",
       "section": "General Policies",
       "section_id": 20711989096081,
-      "source_sha256": "2c3c326e2b7fd7ad5d800eac5b536328e098804d265ea5100659b41d832a6c28",
+      "source_sha256": "a1fd346c32f924f2b739c97fc97d28277937645d3b3e019c3b333b762e78e082",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/52584478338577",
       "title": "Credits",
-      "updated_at": "2026-11-24T10:39:38Z"
+      "updated_at": "2026-12-07T08:10:56Z"
     },
     {
-      "body_sha256": "083b556684a1e773e543862197b5407d911a9ba0e5ffecec1c478e7012cbba86",
+      "body_sha256": "eec57aa17164f48ba74760b4d5e3bd7bcc817ead2a50aca54074d65f20e620e5",
       "category": "For Whitehats",
       "category_id": 5425506638353,
-      "content_sha256": "ca0dd8152c946e57275cf235d389d1a5c9c32b581c770b27af78c86b0a126f96",
+      "content_sha256": "eed12091744424cd317a473cfd081a92fd34001d04037be6e7b560d0c2bd3560",
       "created_at": "2026-11-18T07:38:07Z",
       "id": 53135081936017,
       "local_path": "categories/5425506638353-for-whitehats/53135048760593-immunefi-studio/53135081936017-immunefi-studio.md",
-      "metadata_sha256": "520e567463fa1e04848c7e7ed1b6777b695d1e9b0f945408765db8fe95f4ad42",
+      "metadata_sha256": "0c2e31cf727e43c0ae77371d62352562162b7be7a096ef12d7e75404f958bbe8",
       "section": "Immunefi Studio",
       "section_id": 53135048760593,
-      "source_sha256": "520e567463fa1e04848c7e7ed1b6777b695d1e9b0f945408765db8fe95f4ad42",
+      "source_sha256": "0c2e31cf727e43c0ae77371d62352562162b7be7a096ef12d7e75404f958bbe8",
       "source_url": "https://immunefisupport.zendesk.com/hc/en-us/articles/53135081936017",
       "title": "Immunefi Studio",
-      "updated_at": "2026-11-18T15:14:56Z"
+      "updated_at": "2026-12-02T17:43:56Z"
     },
     {
       "body_sha256": "b1afc434d35243a76fb257c7d12505bba6b084dc5037e65e47696b0f69db2ac3",
@@ -3137,14 +2721,14 @@
       "updated_at": "2026-11-18T13:30:15Z"
     }
   ],
-  "captured_at": "2026-11-28T12:05:17.837Z",
+  "captured_at": "2026-12-18T12:34:40.752Z",
   "counts": {
-    "articles": 196,
+    "articles": 170,
     "categories": 5,
-    "sections": 32
+    "sections": 31
   },
   "locale": "en-us",
-  "manifest_content_sha256": "84023c5530092cb0cbe8469c5e403901a5081d93ca9cfeefa251c3c4fc623feb",
+  "manifest_content_sha256": "d2abe9a64fc21124da6e6bdcb0763d6a835f65e31d3c872ec72a2f0a2b816ff5",
   "origin": "https://immunefisupport.zendesk.com",
   "schema_version": 1
 }
